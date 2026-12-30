@@ -1,0 +1,67 @@
+name: Pubblica APK verificato
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+  push:
+    branches: [main]
+    paths:
+      - scripts/**
+      - .github/workflows/mirror.yml
+permissions:
+  contents: write
+concurrency:
+  group: apk-release-mirror
+  cancel-in-progress: false
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scarica il pacchetto pubblicato
+        id: apk
+        run: python3 scripts/fetch_release.py "$RUNNER_TEMP/Prontuari-Napoli.apk"
+      - name: Verifica firma e identità Android
+        env:
+          EXPECTED_CODE: ${{ steps.apk.outputs.code }}
+          EXPECTED_VERSION: ${{ steps.apk.outputs.version }}
+        run: |
+          set -euo pipefail
+          SDK="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          BT="$(find "$SDK/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -1)"
+          test -x "$BT/apksigner" && test -x "$BT/aapt2"
+          "$BT/apksigner" verify --verbose --print-certs "$RUNNER_TEMP/Prontuari-Napoli.apk" > "$RUNNER_TEMP/cert.txt"
+          python3 scripts/verify_release.py "$RUNNER_TEMP/Prontuari-Napoli.apk" "$BT/aapt2" "$RUNNER_TEMP/cert.txt"
+      - name: Pubblica la release immutabile e aggiorna il feed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.apk.outputs.version }}
+          CODE: ${{ steps.apk.outputs.code }}
+          SHA256: ${{ steps.apk.outputs.sha256 }}
+        run: |
+          set -euo pipefail
+          TAG="v$VERSION"
+          if test -f latest.json; then
+            OLD="$(python3 -c 'import json;print(json.load(open("latest.json"))["versionCode"])')"
+            test "$CODE" -ge "$OLD" || { echo "Versione precedente: pubblicazione bloccata"; exit 1; }
+          fi
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            mkdir -p "$RUNNER_TEMP/verify"
+            gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern Prontuari-Napoli.apk --dir "$RUNNER_TEMP/verify"
+            echo "$SHA256  $RUNNER_TEMP/verify/Prontuari-Napoli.apk" | sha256sum -c -
+          else
+            gh release create "$TAG" "$RUNNER_TEMP/Prontuari-Napoli.apk" --repo "$GITHUB_REPOSITORY" --title "Prontuari Napoli $VERSION" --notes "APK Android firmato. SHA-256: $SHA256" --latest
+          fi
+          python3 - <<'PY'
+          import json,os
+          d={"versionCode":int(os.environ["CODE"]),"versionName":os.environ["VERSION"],
+             "file":"Prontuari-Napoli.apk","sha256":os.environ["SHA256"]}
+          open("latest.json","w").write(json.dumps(d,indent=2)+"\n")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add latest.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Aggiorna feed APK $VERSION"
+            git push
+          fi
