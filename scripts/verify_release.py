@@ -7,9 +7,8 @@ EXPECTED_CERT = "8fad025bb03ac4fd041324857ce9ddedea36ea35ed4092da74ae59b29fd0b26
 PACKAGE = "it.ricettivita.napoli.prontuario"
 apk, aapt, cert_file = sys.argv[1:]
 certs_text = Path(cert_file).read_text()
-signers = re.findall(r"Signer #\d+ certificate SHA-256 digest: ([0-9a-fA-F]+)", certs_text)
-if [s.lower() for s in signers] != [EXPECTED_CERT]:
-    print("Digest pubblici apksigner:", signers, "digest estratti:", certs(Path(apk).read_bytes()), "righe:", [l for l in certs_text.splitlines() if "SHA-256" in l], flush=True)
+signers = re.findall(r"(?:Signer #\d+|V\d+(?:\.\d+)? Signer:) certificate SHA-256 digest: ([0-9a-fA-F]{64})", certs_text)
+if set(s.lower() for s in signers) != {EXPECTED_CERT}:
     raise SystemExit("Firmatario inatteso: serve una migrazione esplicita, non pubblicare.")
 if certs(Path(apk).read_bytes()) != [EXPECTED_CERT]:
     raise SystemExit("Certificato APK inatteso")
