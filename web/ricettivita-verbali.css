@@ -1,0 +1,24 @@
+/* Schede operative: testo, misure e adempimenti restano distinti. */
+.rv-editor,.rv-extra{margin:1rem 0 0;padding:clamp(.8rem,3vw,1.1rem);border:1px solid var(--line,#d5e0e1);border-radius:15px;background:#fff;color:var(--ink,#172d3a)}
+.rv-editor{border-color:#b9d1ce;background:linear-gradient(135deg,#f3f8f6,#fff)}
+.rv-editor h3,.rv-extra h3{margin:0 0 .45rem;font-size:1.04rem;color:#153a46;letter-spacing:-.02em}
+.rv-hint,.rv-status{font-size:.84rem;line-height:1.4;color:#526773;margin:.2rem 0 .65rem}
+.rv-text,.rv-select{display:block;width:100%;font:inherit;font-size:16px;line-height:1.45;color:#172d3a;background:#fff;border:1px solid #bbcece;border-radius:10px;padding:.65rem;box-sizing:border-box}
+.rv-text{min-height:8rem;resize:vertical}
+.rv-select{margin:.5rem 0}
+.rv-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.65rem}
+.rv-actions button{min-height:44px;border-radius:10px;font:inherit;font-weight:650;padding:.45rem .8rem;cursor:pointer}
+.rv-copy{background:#116b70;color:#fff;border:1px solid #116b70}
+.rv-reset{background:#fff;color:#254d55;border:1px solid #bbcece}
+.rv-status:empty{display:none}
+.rv-extra p,.rv-extra li{line-height:1.45}
+.rv-extra p:last-child,.rv-extra ul:last-child{margin-bottom:0}
+.rv-extra ul{padding-left:1.2rem;margin:.35rem 0}
+.rv-diff{margin-top:.7rem}.rv-diff summary{cursor:pointer;font-weight:650;color:#10565d;min-height:36px}
+.rv-text:focus-visible,.rv-select:focus-visible,.rv-actions button:focus-visible,.rv-diff summary:focus-visible{outline:3px solid #a47737;outline-offset:3px}
+
+.rv-editor-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap;margin-bottom:.3rem}
+.rv-editor-head h3{margin:0}
+.rv-editor-head .rv-copy{font:inherit;font-weight:650;min-height:44px;padding:.45rem .8rem;border-radius:10px;cursor:pointer}
+.rv-editor-head .rv-copy:focus-visible{outline:3px solid #a47737;outline-offset:3px}
+.rv-text{min-height:10rem}
