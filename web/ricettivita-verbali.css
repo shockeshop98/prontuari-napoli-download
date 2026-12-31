@@ -22,3 +22,31 @@
 .rv-editor-head .rv-copy{font:inherit;font-weight:650;min-height:44px;padding:.45rem .8rem;border-radius:10px;cursor:pointer}
 .rv-editor-head .rv-copy:focus-visible{outline:3px solid #a47737;outline-offset:3px}
 .rv-text{min-height:10rem}
+
+/* Riferimenti e importi: stessa gerarchia di lettura del prontuario Taxi/NCC. */
+.rv-normative,.rv-amounts{margin:0 0 .85rem;padding:clamp(.8rem,3vw,1.1rem);background:#fff;border:1px solid var(--line,#d5e0e1);border-radius:15px}
+.rv-normative h3,.rv-amounts h3{margin:0 0 .65rem;font-size:1.04rem;letter-spacing:-.02em;color:#153a46}
+.rv-normative dl{margin:0;display:grid;gap:.45rem}
+.rv-normative dl>div{display:grid;grid-template-columns:minmax(125px,22%) 1fr;gap:.5rem;padding:.6rem .7rem;background:#f1f5f5;border-radius:9px}
+.rv-normative dt{font-weight:700;color:#254d55}
+.rv-normative dd{margin:0;line-height:1.45;overflow-wrap:anywhere}
+.rv-law-link{display:block;width:fit-content;font-size:.78rem;color:#10565d;margin-top:.25rem;text-decoration:underline;text-underline-offset:2px}
+.rv-amount-table{width:100%;border-collapse:separate;border-spacing:0;border:1px solid #d5e0e1;border-radius:11px;overflow:hidden;font-size:.94rem}
+.rv-amount-table caption{text-align:left;color:#526773;font-size:.8rem;margin:0 0 .4rem}
+.rv-amount-table th,.rv-amount-table td{padding:.65rem .7rem;text-align:left;vertical-align:top;line-height:1.35}
+.rv-amount-table thead th{background:#e8f0f0;color:#254d55;font-size:.82rem}
+.rv-amount-table tbody th,.rv-amount-table tbody td{border-top:1px solid #d5e0e1}
+.rv-amount-table .rv-primary-amount{background:#e4f2ee;color:#10565d;font-size:clamp(1.15rem,4vw,1.6rem);font-weight:750;white-space:nowrap;letter-spacing:-.035em}
+.rv-amount-note,.rv-calc{font-size:.84rem;color:#526773;line-height:1.4;margin:.6rem 0 0}
+.rv-calc summary{cursor:pointer;color:#10565d;font-weight:650;min-height:36px;padding:.3rem 0}
+.rv-calc dl{display:grid;grid-template-columns:1fr auto;gap:.3rem .7rem;margin:.5rem 0}
+.rv-calc dd{margin:0;font-weight:650;color:#254d55}
+@media(max-width:600px){
+ .rv-normative dl>div{grid-template-columns:1fr;gap:.15rem}
+ .rv-money thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .rv-money tbody,.rv-money tr{display:block}
+ .rv-money tbody td{display:grid;grid-template-columns:minmax(90px,38%) 1fr;gap:.5rem;align-items:start}
+ .rv-money tbody td:first-child{border-top:0}
+ .rv-money tbody td:before{content:attr(data-label);font-size:.78rem;font-weight:700;color:#254d55}
+ .rv-money .rv-primary-amount:before{align-self:center}
+}

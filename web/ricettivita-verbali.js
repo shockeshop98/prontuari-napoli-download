@@ -440,7 +440,7 @@
     };
     edit.box.querySelector('.rv-text').before(select);
    }
-   const anchor=core.querySelector('.pmr-panel')||core.querySelector('.case-law');
+   const anchor=core.querySelector('.rv-amounts')||core.querySelector('.pmr-panel')||core.querySelector('.case-law');
    anchor.after(edit.box);
    const accessory=el(doc,'section','rv-extra');accessory.append(el(doc,'h3','','Sanzioni accessorie'));
    const measure=measures(id),rec=measure.find(x=>x[0].startsWith('Recidiva'));
