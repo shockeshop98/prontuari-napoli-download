@@ -1,13 +1,6 @@
-name: Pubblica APK verificato
+name: Importazione APK storica (manuale)
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '17 */6 * * *'
-  push:
-    branches: [main]
-    paths:
-      - scripts/**
-      - .github/workflows/mirror.yml
 permissions:
   contents: write
 concurrency:

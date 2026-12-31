@@ -2,5 +2,6 @@
   "versionCode": 112,
   "versionName": "1.1.2",
   "file": "Prontuari-Napoli.apk",
-  "sha256": "18304ff784ddb237c84ef0819b2794e546ba4543d25c9d07ecf7d2fd5d8dc216"
+  "sha256": "18304ff784ddb237c84ef0819b2794e546ba4543d25c9d07ecf7d2fd5d8dc216",
+  "certSha256": "8fad025bb03ac4fd041324857ce9ddedea36ea35ed4092da74ae59b29fd0b261"
 }

@@ -1,18 +1,17 @@
-# Prontuari Napoli · APK Android
+# Prontuari Napoli
 
-[**Scarica l’ultimo APK firmato**](https://github.com/shockeshop98/prontuari-napoli-download/releases/latest/download/Prontuari-Napoli.apk)
+- [Apri la web app](https://shockeshop98.github.io/prontuari-napoli-download/)
+- [**Scarica l’ultimo APK firmato**](https://github.com/shockeshop98/prontuari-napoli-download/releases/latest/download/Prontuari-Napoli.apk)
+- [Release Android e SHA-256](https://github.com/shockeshop98/prontuari-napoli-download/releases/latest)
 
-[Apri la versione web](https://prontuario-ricettivita-napoli.teal-vale-9285.chatgpt.site/)
+Questo repository pubblico contiene la distribuzione web e Android. I sorgenti
+di sviluppo e la firma sono separati. Progetto non ufficiale.
 
-Questo repository pubblico distribuisce soltanto APK già pubblicati e firmati.
-I sorgenti sono mantenuti separatamente. Il progetto non è un’app ufficiale del Comune.
+## Pubblicazione
 
-## Aggiornamenti
+GitHub Pages pubblica il contenuto di `web/` tramite Actions. Il link APK punta
+sempre all’ultima release firmata. Il feed `latest.json` contiene versione,
+SHA-256 e impronta pubblica del certificato. Il vecchio importatore dal sito
+precedente è disponibile solo manualmente e rifiuta firme diverse.
 
-Il workflow verifica periodicamente il feed pubblico, lo SHA-256, l’identità
-Android e il certificato del firmatario prima di creare una release. Il link
-in alto punta sempre all’ultima release verificata. La sincronizzazione può
-richiedere fino a 6 ore; si può anche avviare manualmente da Actions.
-
-Un cambio di firma non viene accettato automaticamente: richiede una
-migrazione esplicita. Non pubblicare mai chiavi private o password.
+Mai inserire chiavi private o password nel repository.

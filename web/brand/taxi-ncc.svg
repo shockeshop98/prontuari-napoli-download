@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 120 120" role="img" aria-label="taxi">
+<defs>
+ <linearGradient id="taxi-base" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#213f55"/><stop offset=".52" stop-color="#123249"/><stop offset="1" stop-color="#0b2335"/></linearGradient>
+ <radialGradient id="taxi-glow" cx=".28" cy=".18" r=".95"><stop stop-color="#286978" stop-opacity=".85"/><stop offset="1" stop-color="#0e2c3d" stop-opacity="0"/></radialGradient>
+ <linearGradient id="taxi-foil" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#ffe4a4"/><stop offset=".46" stop-color="#dfb66a"/><stop offset="1" stop-color="#a77c39"/></linearGradient>
+ <linearGradient id="taxi-ivory" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff8e4"/><stop offset="1" stop-color="#d8e6e1"/></linearGradient>
+ <clipPath id="taxi-clip"><rect x="2" y="2" width="116" height="116" rx="23"/></clipPath>
+</defs>
+<g clip-path="url(#taxi-clip)">
+ <rect x="2" y="2" width="116" height="116" rx="23" fill="url(#taxi-base)"/>
+ <rect x="2" y="2" width="116" height="116" rx="23" fill="url(#taxi-glow)"/>
+ <g fill="none" stroke="#85b5b7" stroke-width=".7" opacity=".19">
+  <path d="M-12 41Q38 -9 93 -10M-10 48Q40 -2 100 -5M-9 55Q44 5 107 0M-8 62Q48 12 114 4"/>
+  <path d="M35 128Q83 77 131 78M43 130Q89 84 132 85M51 132Q93 91 132 92M60 134Q100 98 133 99"/>
+ </g>
+</g>
+<rect x="2.5" y="2.5" width="115" height="115" rx="22.5" fill="none" stroke="#a98145" stroke-width="1.1"/>
+<rect x="6" y="6" width="108" height="108" rx="19" fill="none" stroke="#b7c8bf" stroke-opacity=".22" stroke-width=".7"/>
+
+<!-- A front-facing vehicle and converging road markings -->
+<path d="M20 99l11-8m69 8-11-8M38 105l7-7m37 7-7-7" fill="none" stroke="url(#taxi-foil)" stroke-width="2" stroke-linecap="round"/>
+<path d="M36 58 43 42q2-4 7-4h20q5 0 7 4l7 16 6 5v22H30V63z" fill="#0b2535" stroke="url(#taxi-foil)" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M51 34h18l2 5H49z" fill="url(#taxi-foil)" stroke="#f1d292" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M45 45h30l6 14H39z" fill="url(#taxi-ivory)"/>
+<path d="M48 48h24l4 9H44z" fill="#28616b"/>
+<path d="M48 49h10" stroke="#86aca9" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M31 61q29-5 58 0v17q0 5-5 5H36q-5 0-5-5z" fill="url(#taxi-ivory)" stroke="#dfbd78" stroke-width="1.6"/>
+<path d="M37 67h12l-2 6H36zm46 0H71l2 6h11z" fill="url(#taxi-foil)" stroke="#8d713c" stroke-width=".8" stroke-linejoin="round"/>
+<path d="M52 68h16m-14 3h12m-10 3h8" stroke="#25555b" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M36 84v5h8v-5m32 0v5h8v-5" fill="#1d424c" stroke="#d6b574" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M55 92h10m-9 5h8" stroke="#acc7c2" stroke-width="1.7" stroke-linecap="round"/>
+
+</svg>

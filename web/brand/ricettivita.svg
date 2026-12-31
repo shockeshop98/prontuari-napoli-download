@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 120 120" role="img" aria-label="ricettivita">
+<defs>
+ <linearGradient id="ricettivita-base" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#213f55"/><stop offset=".52" stop-color="#123249"/><stop offset="1" stop-color="#0b2335"/></linearGradient>
+ <radialGradient id="ricettivita-glow" cx=".28" cy=".18" r=".95"><stop stop-color="#21757b" stop-opacity=".85"/><stop offset="1" stop-color="#0e2c3d" stop-opacity="0"/></radialGradient>
+ <linearGradient id="ricettivita-foil" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#ffe4a4"/><stop offset=".46" stop-color="#dfb66a"/><stop offset="1" stop-color="#a77c39"/></linearGradient>
+ <linearGradient id="ricettivita-ivory" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff8e4"/><stop offset="1" stop-color="#d8e6e1"/></linearGradient>
+ <clipPath id="ricettivita-clip"><rect x="2" y="2" width="116" height="116" rx="23"/></clipPath>
+</defs>
+<g clip-path="url(#ricettivita-clip)">
+ <rect x="2" y="2" width="116" height="116" rx="23" fill="url(#ricettivita-base)"/>
+ <rect x="2" y="2" width="116" height="116" rx="23" fill="url(#ricettivita-glow)"/>
+ <g fill="none" stroke="#85b5b7" stroke-width=".7" opacity=".19">
+  <path d="M-12 41Q38 -9 93 -10M-10 48Q40 -2 100 -5M-9 55Q44 5 107 0M-8 62Q48 12 114 4"/>
+  <path d="M35 128Q83 77 131 78M43 130Q89 84 132 85M51 132Q93 91 132 92M60 134Q100 98 133 99"/>
+ </g>
+</g>
+<rect x="2.5" y="2.5" width="115" height="115" rx="22.5" fill="none" stroke="#a98145" stroke-width="1.1"/>
+<rect x="6" y="6" width="108" height="108" rx="19" fill="none" stroke="#b7c8bf" stroke-opacity=".22" stroke-width=".7"/>
+
+<!-- A Neapolitan lodging facade: cornice, windows, balconies and arched entry -->
+<circle cx="83" cy="29" r="8" fill="url(#ricettivita-foil)"/>
+<path d="M17 53l17-10 14 7 11-9 15 9 14-7 15 10" fill="none" stroke="#568288" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M31 46h58v46H31z" fill="#b9d1c9" stroke="#dfbd78" stroke-width="1.5"/>
+<path d="M35 48h50v42H35z" fill="url(#ricettivita-ivory)"/>
+<path d="M28 42h64v5H28zM31 38h58v4H31z" fill="url(#ricettivita-foil)"/>
+<path d="M35 38h50" stroke="#e8d095" stroke-width="1.6"/>
+<g fill="#20535b">
+ <path d="M40 60v-5a3 3 0 0 1 6 0v5zm10 0v-5a3 3 0 0 1 6 0v5zm14 0v-5a3 3 0 0 1 6 0v5zm10 0v-5a3 3 0 0 1 6 0v5z"/>
+ <path d="M39 81v-7a4 4 0 0 1 8 0v7zm34 0v-7a4 4 0 0 1 8 0v7z"/>
+</g>
+<path d="M38 61h20m4 0h20M39 83h9m24 0h10" stroke="#ae8d50" stroke-width="2" stroke-linecap="round"/>
+<path d="M52 91V76a8 8 0 0 1 16 0v15z" fill="#174b54" stroke="#b89351" stroke-width="1.7"/>
+<path d="M60 75v14" stroke="#91aaa4" stroke-width="1.3" stroke-linecap="round"/>
+<path d="M27 91h66v4H27zM23 97h74v3H23z" fill="url(#ricettivita-foil)"/>
+<path d="M20 104h80" stroke="#b2c9c4" stroke-width="1.1" opacity=".7" stroke-linecap="round"/>
+
+</svg>
