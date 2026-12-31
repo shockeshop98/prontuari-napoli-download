@@ -353,6 +353,12 @@ main{padding-bottom:calc(95px + env(safe-area-inset-bottom))}
 #sanctionScreen .fidelityDuties{border-left:4px solid #6e8492;background:#f4f7f8}
 #sanctionScreen .fidelityDuties .staticAccessoryTable{margin:8px 0}
 #sanctionScreen .fidelityDuties .officeInfo{margin:9px 0 0;background:#fff}
+
+/* Attestazioni locali: controlli separati e comodi su schermo touch. */
+#sanctionScreen .localActChecks{margin:12px 0 0;padding:10px 12px;border:1px solid #cbdcde;border-radius:10px;background:#f4f8f8}
+#sanctionScreen .localActChecks legend{font-weight:700;color:#244553}
+#sanctionScreen .localActChecks label{display:flex;align-items:center;gap:8px;min-height:44px;font-size:14px;cursor:pointer}
+#sanctionScreen .localActChecks input{width:18px;height:18px;flex:none}
 </style></head><body><div id="hub-return"><a href="../#hub">‹ Prontuari Napoli</a><a href="https://shockeshop98.github.io/prontuario-taxi-ncc-napoli/">Sito originale</a></div>
 <header><div class="brand"><div class="brandLogos"><img id="turisticaLogo" class="turisticaBadge" src="assets/logo-polizia-turistica.png" alt="Stemma Polizia Turistica con il canguro"><img id="csaLogo" class="csaLogo" src="assets/logo-csa-nuovo.jpeg" width="1146" height="752" alt="CSA — Città Metropolitana di Napoli"><img id="poliziaLogo" class="seal" alt="" hidden aria-hidden="true"></div><div class="brandCopy"><div class="eyebrow">Polizia Municipale Napoli · Prontuario operativo</div><h1 class="taxi-mark-title"><img class="taxi-module-mark" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgMTIwIDEyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJUYXhpIGUgTkNDIj4KPGRlZnM+CiA8bGluZWFyR3JhZGllbnQgaWQ9InRheGktYmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICA8c3RvcCBzdG9wLWNvbG9yPSIjMjE1MzZhIi8+PHN0b3Agb2Zmc2V0PSIuNTIiIHN0b3AtY29sb3I9IiMxNjM4NGUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxMDI4M2MiLz4KIDwvbGluZWFyR3JhZGllbnQ+CjwvZGVmcz4KPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjExNiIgaGVpZ2h0PSIxMTYiIHJ4PSIyNiIgZmlsbD0idXJsKCN0YXhpLWJnKSIvPgo8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmM2Y1ZWQiIHN0cm9rZS13aWR0aD0iNC4zIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgo8cGF0aCBkPSJNMzQgNTNsNS0xMXEyLTYgOS02aDI0cTcgMCA5IDZsNSAxMXE2IDMgNiAxMHYxM3EwIDYtNiA2SDM0cS02IDAtNi02VjYzcTAtNyA2LTEweiIvPgo8cGF0aCBkPSJNMzUgNTNoNTBtLTUwIDI5djVtNTAtNXY1Ii8+CjxyZWN0IHg9IjQ5IiB5PSIyOCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjkiIHJ4PSIzLjUiIHN0cm9rZT0iI2U4YmQ3MyIgc3Ryb2tlLXdpZHRoPSIzLjUiLz4KPHBhdGggZD0iTTM3IDY4aDltMjggMGg5IiBzdHJva2U9IiNlOGJkNzMiIHN0cm9rZS13aWR0aD0iNC4zIi8+CjwvZz4KPC9zdmc+" width="36" height="36" alt="" aria-hidden="true"><span>Taxi, NCC e trazione animale</span></h1><div class="brandCredits"><p class="brandAuthor trialAuthor">A cura dell’Agente <strong>Antonio Balzano</strong><span>U.O. G.I.T.</span></p><p class="brandAuthor trialAuthor">Con la collaborazione del Sottotenente <strong>Pasquale D’Ascoli</strong><span>Polizia Turistica</span></p></div></div></div></header>
 <main><nav class="appNav" aria-label="Navigazione principale"><button data-view="help" class="active"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>Prontuario</span></button><button data-view="index"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><span>Indice</span></button><button data-view="sources"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5c4-1 6 0 8 2 2-2 4-3 8-2v14c-4-1-6 0-8 2-2-2-4-3-8-2zM12 7v14"/></svg><span>Fonti e allegati</span></button><button id="roadLegend"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 10v6m0-9h.01"/></svg><span>Legenda</span></button><button id="fullPDF"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h8l5 5v13H6zM14 3v6h5M9 15h7"/></svg><span>Prontuario PDF</span></button></nav>
@@ -548,5 +554,100 @@ const render=window.renderSanction;
 if(typeof render==='function')window.renderSanction=function(...args){const result=render.apply(this,args);enhance();return result;};
 document.addEventListener('change',()=>queueMicrotask(enhance));
 enhance();
+})();
+
+/* Diciture operative locali. Non modifica fatti, importi o riferimenti della fonte. */
+(()=>{
+'use strict';
+const PATENTE='La patente di guida viene ritirata e sarà trasmessa alla Prefettura – U.T.G. di Napoli, unitamente a copia del presente verbale.';
+const GUIDA='Al conducente viene rilasciato permesso provvisorio di guida per il solo tempo necessario a condurre il veicolo presso […], luogo di custodia indicato dall’interessato.';
+const CIRCOLAZIONE='Al conducente viene rilasciato permesso provvisorio di circolazione per il solo tempo necessario a condurre il veicolo, per la via più breve, presso […], luogo di custodia indicato dall’interessato.';
+const FERMO='Il veicolo è sottoposto a fermo amministrativo per la durata della sospensione del documento di circolazione e affidato in custodia a […], che lo custodirà presso […], come da separato verbale.';
+const SEQUESTRO='Il veicolo è sottoposto a sequestro ai fini della confisca e affidato in custodia a […], che lo custodirà presso […], come da separato verbale.';
+const DOCUMENTO='Il documento di circolazione è ritirato e sarà trasmesso con copia del verbale all’UMC entro cinque giorni.';
+const w=window;
+// Le prime schede Taxi hanno clausole selezionabili condivise dal renderer originale.
+const c=w.prontuarioRevisionClauseText;
+if(c){
+ c.patente=PATENTE;
+ c.sequestro=SEQUESTRO+' Il documento di circolazione è trattenuto.';
+ c.fermo=FERMO;
+ c.trasferimento=CIRCOLAZIONE+' Si avverte il conducente che il veicolo sarà sottoposto a fermo amministrativo per tutta la durata della sospensione del documento di circolazione.';
+}
+// Le altre schede hanno atti condizionali nel modello. Non si interviene sulle misure
+// né sugli importi: si separano soltanto le attestazioni già previste dalla fonte.
+const original=w.prontuarioUltimeDefinition;
+if(typeof original==='function')w.prontuarioUltimeDefinition=(item,type,base)=>{
+ const model=original(item,type,base);
+ if(!model||!Array.isArray(model.acts))return model;
+ const acts=[];
+ for(const a of model.acts){
+  if(a.id==='patente')acts.push({...a,text:PATENTE});
+  else if(a.id==='sequestro')acts.push({...a,text:SEQUESTRO});
+  else if(a.id==='atti-veicolo')continue; // Le due attestazioni sono selezionabili separatamente.
+  else if(a.id==='documento'&&/Permesso di trasferimento, fermo e custodia/i.test(a.text))
+   acts.push({...a,title:'Ritiro del documento di circolazione effettivamente eseguito',text:DOCUMENTO});
+  else acts.push(a);
+ }
+ return {...model,acts};
+};
+// Il permesso e il fermo si copiano solo se l’operatore li conferma separatamente.
+const rendered=new WeakMap();
+function sync(){
+ const panel=document.getElementById('sanctionScreen');
+ if(!panel||panel.hidden)return;
+ const section=panel.querySelector('.staticFormula');
+ if(!section)return;
+ const seizure=section.querySelector('[data-revision-act="sequestro"]');
+ const seizureLabel=seizure?.closest('label');
+ if(seizureLabel&&!seizureLabel.dataset.localWording){
+  seizureLabel.replaceChildren(seizure,document.createTextNode(' Sequestro, trattenimento del documento e affidamento in custodia effettivamente eseguiti'));
+  seizureLabel.dataset.localWording='1';
+ }
+ const patent=section.querySelector('[data-revision-act="patente"]:checked,[data-terza-act="patente"]:checked');
+ const doc=section.querySelector('[data-seconda-act="documento"]:checked,[data-terza-act="documento"]:checked');
+ const mode=patent?'guida':doc?'circolazione':'';
+ let box=section.querySelector('[data-local-atti]');
+ if(box&&box.dataset.localAtti!==mode){box.remove();box=null;}
+ if(mode&&!box){
+  box=document.createElement('fieldset');box.className='localActChecks';box.dataset.localAtti=mode;box.dataset.noCopy='';
+  const legend=document.createElement('legend');legend.textContent='Attesta solo gli atti eseguiti';box.append(legend);
+  const options=mode==='guida'?[['guida','Permesso provvisorio di guida rilasciato']]:
+   [['circolazione','Permesso provvisorio di circolazione rilasciato'],['fermo','Fermo e affidamento in custodia eseguiti']];
+  for(const [id,title] of options){
+   const label=document.createElement('label'),input=document.createElement('input');
+   input.type='checkbox';input.dataset.localAct=id;label.append(input,document.createTextNode(' '+title));box.append(label);
+  }
+  const parent=(patent||doc)?.closest('fieldset');
+  if(parent)parent.after(box);else section.append(box);
+ }else if(!mode&&box){box.remove();box=null;}
+ const checked=new Set(box?[...box.querySelectorAll('[data-local-act]:checked')].map(i=>i.dataset.localAct):[]);
+ const extras=mode==='guida'?(checked.has('guida')?[GUIDA]:[]):
+  [checked.has('circolazione')?CIRCOLAZIONE:'',checked.has('fermo')?FERMO:''].filter(Boolean);
+ const anchor=mode==='guida'?PATENTE:DOCUMENTO;
+ for(const part of section.querySelectorAll('.staticFormulaPart')){
+  const old=rendered.get(part),current=part.dataset.copyText||'';
+  // Non rimuovere frasi uguali già presenti nella fonte, ad esempio nel riquadro Taxi.
+  const reuse=!!old&&current===old.decorated;
+  const raw=reuse?old.base:current;
+  const insertion=extras.length&&raw.includes(anchor)?anchor+' '+extras.join(' '):'';
+  const decorated=insertion?raw.replace(anchor,insertion):raw;
+  if(part.dataset.copyText!==undefined)part.dataset.copyText=decorated;
+  const walker=document.createTreeWalker(part,NodeFilter.SHOW_TEXT),nodes=[];let n;
+  while((n=walker.nextNode()))if(!n.parentElement.closest('.staticPointHints'))nodes.push(n);
+  for(const node of nodes){
+   let value=node.nodeValue;
+   if(reuse&&old.insertion)value=value.replace(old.insertion,old.anchor);
+   if(insertion)value=value.replace(anchor,insertion);
+   if(value!==node.nodeValue)node.nodeValue=value;
+  }
+  rendered.set(part,{base:raw,decorated,insertion,anchor});
+ }
+}
+if(typeof document!=='undefined'){
+ const render=w.renderSanction;
+ if(typeof render==='function')w.renderSanction=function(...args){const result=render.apply(this,args);sync();return result;};
+ document.addEventListener('change',()=>queueMicrotask(sync));
+}
 })();
 </script></body></html>
