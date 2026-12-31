@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 120 120" role="img" aria-label="prontuari">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 120 120" role="img" aria-label="Prontuari Napoli">
 <defs>
- <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#15354a"/><stop offset="0.58" stop-color="#10283d"/><stop offset="1" stop-color="#0c1e31"/></linearGradient>
+ <linearGradient id="napoli-bg" x1="0" y1="0" x2="1" y2="1">
+  <stop stop-color="#21536a"/><stop offset=".52" stop-color="#16384e"/><stop offset="1" stop-color="#10283c"/>
+ </linearGradient>
 </defs>
-<rect x="2" y="2" width="116" height="116" rx="26" fill="url(#base)"/>
-<path d="M82 3h10q25 0 25 25v10z" fill="#fff" opacity=".045"/>
-<rect x="2.5" y="2.5" width="115" height="115" rx="25.5" fill="none" stroke="#a9c5c6" stroke-opacity=".22"/>
-<path d="M29 45 45 33 52 30h11l8 4 18 11" fill="none" stroke="#dfba78" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="78" cy="27" r="3.5" fill="#dfba78"/>
-<path d="M25 57 53 45v34L25 91z" fill="#29a69a"/>
-<path d="M61 45 95 56v35L61 79z" fill="#d9eee8"/>
-<path d="m25 94 28-12v5L25 99zm36-12 34 12v5L61 87z" fill="#bb955e"/>
-<path d="m31 62 16-7m-16 14 16-7m21-7 20 7m-20 1 20 7" fill="none" stroke="#153746" stroke-width="2.1" stroke-linecap="round"/>
+<rect x="2" y="2" width="116" height="116" rx="26" fill="url(#napoli-bg)"/>
+<g fill="none" stroke="#f3f5ed" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M27 57c12-3 23 0 33 8 10-8 21-11 33-8v26c-13-3-24 0-33 8-9-8-20-11-33-8z"/>
+<path d="M60 66v24"/>
+<path d="M36 48c9-4 15-11 20-15 3-1 6 2 9 2 3 0 5-2 8-2 5 5 10 11 17 15" stroke="#e8bd73" stroke-width="3.7"/>
+<circle cx="91" cy="29" r="2.7" fill="#e8bd73" stroke="none"/>
+</g>
 </svg>

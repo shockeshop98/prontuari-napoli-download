@@ -1,15 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 120 120" role="img" aria-label="taxi-ncc">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 120 120" role="img" aria-label="Taxi e NCC">
 <defs>
- <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#223747"/><stop offset="0.58" stop-color="#142b3c"/><stop offset="1" stop-color="#0d2133"/></linearGradient>
+ <linearGradient id="taxi-bg" x1="0" y1="0" x2="1" y2="1">
+  <stop stop-color="#21536a"/><stop offset=".52" stop-color="#16384e"/><stop offset="1" stop-color="#10283c"/>
+ </linearGradient>
 </defs>
-<rect x="2" y="2" width="116" height="116" rx="26" fill="url(#base)"/>
-<path d="M82 3h10q25 0 25 25v10z" fill="#fff" opacity=".045"/>
-<rect x="2.5" y="2.5" width="115" height="115" rx="25.5" fill="none" stroke="#a9c5c6" stroke-opacity=".22"/>
-<path d="M27 67 34 58l12-3 10-13q3-4 9-4h13q5 0 9 5l9 15 7 4 3 12v8H22V72q0-4 5-5z" fill="#e8ede7"/>
-<path d="m48 55 10-12h11v12zm25-12h5q4 0 7 5l5 8H73z" fill="#16404a"/>
-<path d="M59 34h17l3 5H56z" fill="#dfba78"/>
-<path d="M25 68h10m59 0h8M45 61h43" fill="none" stroke="#46a79f" stroke-width="3" stroke-linecap="round"/>
-<circle cx="40" cy="82" r="9" fill="#102b3c"/><circle cx="88" cy="82" r="9" fill="#102b3c"/>
-<circle cx="40" cy="82" r="4" fill="#46a79f"/><circle cx="88" cy="82" r="4" fill="#46a79f"/>
-<path d="M27 98h66" stroke="#bb955e" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="2" y="2" width="116" height="116" rx="26" fill="url(#taxi-bg)"/>
+<g fill="none" stroke="#f3f5ed" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M34 53l5-11q2-6 9-6h24q7 0 9 6l5 11q6 3 6 10v13q0 6-6 6H34q-6 0-6-6V63q0-7 6-10z"/>
+<path d="M35 53h50m-50 29v5m50-5v5"/>
+<rect x="49" y="28" width="22" height="9" rx="3.5" stroke="#e8bd73" stroke-width="3.5"/>
+<path d="M37 68h9m28 0h9" stroke="#e8bd73" stroke-width="4.3"/>
+</g>
 </svg>
