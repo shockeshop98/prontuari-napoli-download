@@ -56,7 +56,7 @@
     "version.json": "2e0ba3aa030ab8e4e92d66357492fea0c41e567e1527d84667468a1681ef2a5d",
     "sw.js": "20ff966d91e03aacfe8e255dc3e6558af67e8f44b5b876587f1855c92796b5dd"
   },
-  "integrated_index_sha256": "f31c080f4ac05ca575eb1596a1bd0219ca924cb008897f2e599c801a0ba2d028",
-  "integrated_sw_sha256": "a2f8fda965c93c84481981ef54e6e857f2559f41f7a50ce203b42797376ebb26",
-  "local_presentation_revision": "1.1.5"
+  "integrated_index_sha256": "2cf4f4685af4c3b3cedea639d6674c060339b6c614cb3a62e679c9c30dd2b1f6",
+  "integrated_sw_sha256": "ee6814805070e705f9357935745fd5df915ba77d9ce4186a9f1cf9f167693bfb",
+  "local_presentation_revision": "1.1.6"
 }

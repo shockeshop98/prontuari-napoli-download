@@ -1,30 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 120 120" role="img" aria-label="napoli">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 120 120" role="img" aria-label="prontuari">
 <defs>
- <linearGradient id="napoli-base" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#213f55"/><stop offset=".52" stop-color="#123249"/><stop offset="1" stop-color="#0b2335"/></linearGradient>
- <radialGradient id="napoli-glow" cx=".28" cy=".18" r=".95"><stop stop-color="#287780" stop-opacity=".85"/><stop offset="1" stop-color="#0e2c3d" stop-opacity="0"/></radialGradient>
- <linearGradient id="napoli-foil" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#ffe4a4"/><stop offset=".46" stop-color="#dfb66a"/><stop offset="1" stop-color="#a77c39"/></linearGradient>
- <linearGradient id="napoli-ivory" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff8e4"/><stop offset="1" stop-color="#d8e6e1"/></linearGradient>
- <clipPath id="napoli-clip"><rect x="2" y="2" width="116" height="116" rx="23"/></clipPath>
+ <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#15354a"/><stop offset="0.58" stop-color="#10283d"/><stop offset="1" stop-color="#0c1e31"/></linearGradient>
 </defs>
-<g clip-path="url(#napoli-clip)">
- <rect x="2" y="2" width="116" height="116" rx="23" fill="url(#napoli-base)"/>
- <rect x="2" y="2" width="116" height="116" rx="23" fill="url(#napoli-glow)"/>
- <g fill="none" stroke="#85b5b7" stroke-width=".7" opacity=".19">
-  <path d="M-12 41Q38 -9 93 -10M-10 48Q40 -2 100 -5M-9 55Q44 5 107 0M-8 62Q48 12 114 4"/>
-  <path d="M35 128Q83 77 131 78M43 130Q89 84 132 85M51 132Q93 91 132 92M60 134Q100 98 133 99"/>
- </g>
-</g>
-<rect x="2.5" y="2.5" width="115" height="115" rx="22.5" fill="none" stroke="#a98145" stroke-width="1.1"/>
-<rect x="6" y="6" width="108" height="108" rx="19" fill="none" stroke="#b7c8bf" stroke-opacity=".22" stroke-width=".7"/>
-
-<!-- Vesuvius and sunrise above an open register -->
-<circle cx="78" cy="33" r="8" fill="url(#napoli-foil)"/>
-<path d="M24 59 43 48 53 38 60 41 66 37 78 49 95 59" fill="#32646b" stroke="url(#napoli-foil)" stroke-width="2.5" stroke-linejoin="round"/>
-<path d="m43 50 11-8 6 3 6-4 9 10M32 57l14-4 8-7" fill="none" stroke="#b9d1c6" stroke-width="1.2" stroke-linecap="round" opacity=".85"/>
-<!-- Layered pages and hinged spine -->
-<path d="M20 60Q40 55 60 68q20-13 40-8v30q-23-4-40 9-17-13-40-9z" fill="#0b2232" stroke="url(#napoli-foil)" stroke-width="2.5" stroke-linejoin="round"/>
-<path d="M24 57q19-3 36 10 17-13 36-10v28q-19-3-36 10-17-13-36-10z" fill="url(#napoli-ivory)" stroke="#d3ac69" stroke-width="1.5" stroke-linejoin="round"/>
-<path d="M60 67v28M31 65q11 0 22 7m-22 0q11 0 22 7m-22 0q10 0 17 4m19-11q11-7 22-7m-22 14q11-7 22-7m-17 11q8-5 17-4" fill="none" stroke="#23545b" stroke-width="1.65" stroke-linecap="round"/>
-<path d="M47 103q13-5 26 0" fill="none" stroke="url(#napoli-foil)" stroke-width="1.8" stroke-linecap="round"/>
-
+<rect x="2" y="2" width="116" height="116" rx="26" fill="url(#base)"/>
+<path d="M82 3h10q25 0 25 25v10z" fill="#fff" opacity=".045"/>
+<rect x="2.5" y="2.5" width="115" height="115" rx="25.5" fill="none" stroke="#a9c5c6" stroke-opacity=".22"/>
+<path d="M29 45 45 33 52 30h11l8 4 18 11" fill="none" stroke="#dfba78" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="78" cy="27" r="3.5" fill="#dfba78"/>
+<path d="M25 57 53 45v34L25 91z" fill="#29a69a"/>
+<path d="M61 45 95 56v35L61 79z" fill="#d9eee8"/>
+<path d="m25 94 28-12v5L25 99zm36-12 34 12v5L61 87z" fill="#bb955e"/>
+<path d="m31 62 16-7m-16 14 16-7m21-7 20 7m-20 1 20 7" fill="none" stroke="#153746" stroke-width="2.1" stroke-linecap="round"/>
 </svg>

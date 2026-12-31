@@ -1,4 +1,4 @@
-const CACHE='ricettivita-napoli-v115';
+const CACHE='ricettivita-napoli-v116';
 const SHELL=["./","./index.html","./allegati/Prontuario_Ricettivita_Napoli_Normativa.pdf"];
 // Activate an update only after the entire version is stored; retain the previous cache if installation fails.
 self.addEventListener('install',e=>e.waitUntil((async()=>{
