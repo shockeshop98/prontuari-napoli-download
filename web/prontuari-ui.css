@@ -1,0 +1,47 @@
+/* Controlli preferiti, comuni ai due prontuari. */
+.ui-fav-link,.ui-fav-toggle,.ui-fav-remove{
+ display:inline-flex;align-items:center;justify-content:center;gap:.45rem;min-height:44px;
+ font:inherit;font-weight:650;line-height:1.2;text-decoration:none;cursor:pointer;
+ border:1px solid #c8d9dc;border-radius:10px;padding:.5rem .75rem;background:#fff;color:#174a53;
+}
+.ui-fav-link svg,.ui-fav-toggle svg{width:21px;height:21px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.ui-fav-link:hover,.ui-fav-toggle:hover,.ui-fav-remove:hover{border-color:#126b73}
+.ui-fav-link:focus-visible,.ui-fav-toggle:focus-visible,.ui-fav-remove:focus-visible,.ui-fav-item a:focus-visible{outline:3px solid #b69250;outline-offset:3px}
+.ui-fav-link{font-size:.86rem;white-space:nowrap;position:relative}
+.ui-fav-link small{border-radius:1rem;background:#126b73;color:white;padding:.1rem .35rem;font-size:.7rem}
+.ui-fav-row{display:flex;justify-content:flex-end;margin-top:.7rem}
+.case-hero .ui-fav-toggle,.caseHero .ui-fav-toggle{background:#ffffff18;color:#fff;border-color:#ffffff60}
+.case-hero .ui-fav-toggle.is-saved,.caseHero .ui-fav-toggle.is-saved,.ui-fav-toggle.is-saved{
+ background:#e9d29b;color:#142d42;border-color:#c49b4d;
+}
+.ui-fav-toggle.is-saved svg{fill:currentColor}
+.app-screen>.ui-fav-row{justify-content:flex-start;margin:0 0 1rem}
+.resultsHeading .ui-fav-row{justify-content:flex-start;margin:.45rem 0}
+#hub-return .ui-fav-link{background:#ffffff18;color:#fff;border:1px solid #ffffff50;min-height:36px;padding:.35rem .55rem;flex:none}
+#hub-return .ui-fav-link span{display:inline}
+#hub-return .ui-fav-link small{background:#e6c992;color:#142d42}
+.ui-fav-status:not(:empty){position:fixed;z-index:1000;bottom:calc(82px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:#142d42;color:#fff;border-radius:12px;padding:.65rem .95rem;box-shadow:0 4px 16px #142d4230;max-width:90vw;text-align:center}
+.ui-fav-group{margin:1rem 0;background:#fff;border:1px solid #d5e0e5;border-radius:14px;padding:1rem}
+.ui-fav-group h2{color:#173c49;font-size:1.25rem;margin:0 0 .55rem}
+.ui-fav-item{display:flex;align-items:center;gap:.5rem;border-top:1px solid #d5e0e5;padding:.6rem 0}
+.ui-fav-item a{flex:1;min-width:0;display:block;color:#173c49;text-decoration:none;line-height:1.4;padding:.3rem 0}
+.ui-fav-item a:hover strong{text-decoration:underline}
+.ui-fav-item small{display:block;color:#526772}
+.ui-fav-remove{font-size:.82rem;min-height:40px;padding:.4rem .6rem}
+.ui-fav-empty{background:#fff;border:1px solid #d5e0e5;padding:1rem;border-radius:12px;color:#526772}
+.fav-page{margin:0;background:#edf2f3;color:#172e3e;font:1rem/1.53 system-ui,-apple-system,sans-serif;min-height:100vh}
+.fav-page header{background:linear-gradient(115deg,#142d42,#174a53);color:white;padding:1.1rem max(1rem,calc((100vw - 60rem)/2))}
+.fav-page header a{color:#e6c992;text-decoration:none;font-weight:650}
+.fav-page main{max-width:60rem;margin:auto;padding:1rem}
+.fav-page .ui-fav-intro{background:linear-gradient(115deg,#142d42,#174a53);color:#fff;border-radius:14px;padding:1.2rem}
+.fav-page h1{margin:.2rem 0;font-size:clamp(1.7rem,5vw,2.4rem)}
+.fav-page .ui-fav-intro p{margin:.3rem 0 0;color:#dcebed}
+@media(max-width:520px){
+ .ui-fav-link span{display:none}
+ .ui-fav-link{padding:.45rem;min-width:44px}
+ .mast-tools{gap:.35rem!important}
+ #hub-return .ui-fav-link span{display:inline}
+ .ui-fav-toggle{font-size:.88rem}
+}
+
+@media(max-width:350px){#hub-return .ui-fav-link span{display:none}}

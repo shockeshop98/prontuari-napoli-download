@@ -50,3 +50,44 @@
  .rv-money tbody td:before{content:attr(data-label);font-size:.78rem;font-weight:700;color:#254d55}
  .rv-money .rv-primary-amount:before{align-self:center}
 }
+
+/* Impaginazione operativa comune a Taxi/NCC, senza alterare i testi. */
+.core-case{display:flex;flex-direction:column;gap:.7rem}
+.core-case > *{margin:0!important}
+.core-case .rv-amounts,.core-case .rv-normative,.core-case .rv-extra,.core-case .rv-editor{
+ border:1px solid #d5e0e5;border-radius:13px;background:#fff;padding:clamp(.85rem,3vw,1.15rem);
+ box-shadow:0 2px 9px #142d4209;
+}
+.core-case .rv-amounts{border-top:3px solid #b69250}
+.core-case .rv-editor{border-left:4px solid #126b73;background:#f1f7f7}
+.core-case .rv-extra{border-left:4px solid #59778a}
+.core-case .rv-extra:last-child{background:#f2f5f7;border-left-color:#718997}
+.core-case h3{font-size:1.04rem;letter-spacing:-.02em;color:#173c49}
+.core-case .rv-text{padding:.75rem .85rem;margin:.5rem 0 0;background:#fff;border:1px solid #d6e3e7;
+ border-radius:9px;font-size:1rem;line-height:1.55;min-height:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.core-case .rv-select{max-width:100%;margin:.5rem 0;min-height:44px;background:white}
+.core-case .rv-normative dl>div{background:#f1f5f7}
+.core-case .rv-amount-table .rv-primary-amount{background:#e5f2ee;color:#10565d}
+.core-case .rv-amount-note,.core-case .rv-calc{margin-top:.55rem}
+.core-case .field-check,.core-case .note,.core-case .case-more{border-radius:11px}
+.core-case .case-more{background:#fff;border:1px solid #d5e0e5;padding:.65rem .85rem}
+.core-case .case-more summary{min-height:36px;cursor:pointer;font-weight:650;color:#10565d}
+/* Titoli e bordi coerenti con i blocchi della scheda Taxi/NCC. */
+.core-case .rv-normative{background:#f1f5f7;border-left:4px solid #31566a}
+.core-case .rv-amounts{background:#f4faf8;border-left:4px solid #126b73;border-top:1px solid #d5e0e5}
+.core-case .rv-extra{border-left:4px solid #56758a}
+.core-case .rv-editor{border-left:4px solid #126b73;background:#fff}
+.core-case .rv-text{background:#f4f7f8;border-color:#e0e9eb}
+.core-case .rv-amount-table thead th{background:#17384b;color:#fff}
+/* Su telefono il PMR è in primo piano, come nelle schede Taxi/NCC. */
+@media(max-width:600px){
+ .core-case .rv-money{display:block;border:0;overflow:visible;background:transparent}
+ .core-case .rv-money caption{display:block;margin:0 0 .45rem}
+ .core-case .rv-money thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .core-case .rv-money tbody{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.45rem}
+ .core-case .rv-money tr{display:contents}
+ .core-case .rv-money tbody td{display:block;min-width:0;border:1px solid #d6e3e5;border-radius:10px;padding:.6rem;background:#fff;color:#142d42;font-weight:650;font-size:.95rem;overflow-wrap:anywhere}
+ .core-case .rv-money tbody td:before{display:block;font-size:.75rem;font-weight:650;color:#526772;margin-bottom:.2rem}
+ .core-case .rv-money tbody td.rv-primary-amount{grid-column:1/-1;order:-1;background:#dcefeb;color:#105b61;font-size:1.55rem;font-weight:750}
+ .core-case .rv-money tbody td.rv-primary-amount:before{color:#105b61}
+}

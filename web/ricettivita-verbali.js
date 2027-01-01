@@ -404,22 +404,12 @@
   return 'Accertata in data [DATA] la violazione [FATTO E NORMA], verificati i presupposti dell’art. 6 D.Lgs. 103/2024 [PRIMO ACCERTAMENTO NEL QUINQUENNIO, MASSIMO NON SUPERIORE A €5.000, SANABILITÀ E ASSENZA DI ESCLUSIONI], si diffida [DESTINATARIO] a regolarizzare [VIOLAZIONE ED EFFETTI] mediante [ADEMPIMENTO] entro [TERMINE NON SUPERIORE A 20 GIORNI] dalla notificazione della presente. La regolarizzazione dovrà essere documentata con [MODALITÀ E UFFICIO]. [AVVERTENZE E DATI DI NOTIFICA].';
  }
  function el(doc,tag,cls,text){const n=doc.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n}
- async function copyText(text,area,status){
-  let ok=false;
-  try{if(window.ProntuarioClipboard&&window.ProntuarioClipboard.copy)ok=window.ProntuarioClipboard.copy(text)===true}catch(_){}
-  try{if(!ok&&navigator.clipboard&&navigator.clipboard.writeText){await navigator.clipboard.writeText(text);ok=true}}catch(_){}
-  if(!ok){area.focus();area.select();try{ok=document.execCommand('copy')}catch(_){}}
-  status.textContent=ok?( /\[[^\]]+\]/.test(text)?'Bozza copiata. Completa i campi tra parentesi quadre.':'Testo copiato.'):'Testo selezionato: usa il comando Copia.';
- }
+ // Testo standard di consultazione: nessun editor, copia o attestazione automatica.
  function editor(doc,title,initial){
-  const box=el(doc,'section','rv-editor'),h=el(doc,'h3','',title);
-  const area=el(doc,'textarea','rv-text');area.value=initial;area.rows=7;area.setAttribute('aria-label',title);area.spellcheck=true;
-  const head=el(doc,'div','rv-editor-head'),actions=el(doc,'div','rv-actions'),
-   copy=el(doc,'button','rv-copy','Copia bozza'),reset=el(doc,'button','rv-reset','Ripristina');
-  copy.type=reset.type='button';const status=el(doc,'p','rv-status');status.setAttribute('role','status');
-  copy.onclick=()=>copyText(area.value,area,status);
-  reset.onclick=()=>{area.value=initial;status.textContent='Bozza ripristinata.'};
-  head.append(h,copy);actions.append(reset);box.append(head,status,area,actions);return {box,area,status};
+  const box=el(doc,'section','rv-editor'),h=el(doc,'h3','','Testo standard '+(title==='Testo della diffida'?'della diffida':'del verbale'));
+  const area=el(doc,'p','rv-text',initial);
+  box.append(h,area);
+  return {box,area};
  }
  function mount(doc){
   const standalone=(location.pathname.match(/caso-([A-Z]\d\d)\.html$/)||[])[1];
@@ -428,17 +418,11 @@
    if(!cases[id]||core.dataset.rvReady)continue;core.dataset.rvReady='1';
    const item=cases[id],edit=editor(doc,'Corpo del verbale',buildDraft(id));
    edit.box.dataset.verbaleId=id;
-   const hint=el(doc,'p','rv-hint','Bozza modificabile: sostituisci i campi tra [ ] con i soli fatti accertati.');
-   edit.box.querySelector('.rv-editor-head').after(hint);
    if(item.forms.length>1){
     const select=el(doc,'select','rv-select');select.setAttribute('aria-label','Tipo di dicitura');
     item.forms.forEach((f,i)=>{const opt=el(doc,'option','',f[0]);opt.value=String(i);select.append(opt)});
-    let current=0;const saved=new Map();
-    select.onchange=()=>{saved.set(current,edit.area.value);current=Number(select.value);
-     edit.area.value=saved.get(current)||buildDraft(id,current);edit.status.textContent='';
-     edit.box.querySelector('.rv-reset').onclick=()=>{edit.area.value=buildDraft(id,current);saved.delete(current);edit.status.textContent='Bozza ripristinata.'};
-    };
-    edit.box.querySelector('.rv-text').before(select);
+    select.onchange=()=>{edit.area.textContent=buildDraft(id,Number(select.value))};
+    edit.area.before(select);
    }
    const anchor=core.querySelector('.rv-amounts')||core.querySelector('.pmr-panel')||core.querySelector('.case-law');
    anchor.after(edit.box);
@@ -459,7 +443,16 @@
     details.append(editor(doc,'Testo della diffida',diffidaDraft()).box);duties.append(details);
    }
    core.append(duties);
+   // Stesso ordine di lettura del Taxi/NCC. Sposta solo i blocchi, senza riscrivere i dati.
+   const norm=core.querySelector('.rv-normative'),amount=core.querySelector('.rv-amounts');
+   const sectorBlocks=[...core.querySelectorAll(':scope > .rv-extra')].filter(n=>n!==accessory&&n!==duties);
+   const other=[...core.children].filter(n=>![amount,accessory,norm,edit.box,duties,...sectorBlocks].includes(n));
+   core.append(...[norm,amount,accessory,edit.box,...other,...sectorBlocks,duties].filter(Boolean));
   }
  }
  return {cases,diffStates,buildDraft,measures,diffidaDraft,mount};
 });
+// Carica l'interfaccia condivisa anche nelle schede autonome.
+if(typeof document!=='undefined'&&document.currentScript?.src){
+ const ui=document.createElement('script');ui.src=new URL('prontuari-ui.js',document.currentScript.src).href;document.head.append(ui);
+}
