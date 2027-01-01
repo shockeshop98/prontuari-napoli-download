@@ -1,10 +1,10 @@
 // Keep this identifier equal to BUILD_ID in index.html and build_id in version.json.
-const BUILD_ID = 'ee5da5dd1cafbe41296eccdb48dc4976a79454227bcfbe052e283c2a6fda3e20';
-const CORE_CACHE = `prontuario-core-${BUILD_ID}-napoli121`;
-const DOC_CACHE = `prontuario-docs-${BUILD_ID}-napoli121`;
+const BUILD_ID = '9fe5b01cf77829554f7c943b4917b0ad4f81407148fb043f7366723ed2d45a1c';
+const CORE_CACHE = `prontuario-core-${BUILD_ID}-napoli125`;
+const DOC_CACHE = `prontuario-docs-${BUILD_ID}-napoli125`;
 const PREFIX = 'prontuario-';
 const ROOT = new URL('./', self.location.href);
-const CORE = ['index.html', 'manifest.webmanifest', 'assets/polizia-locale-napoli.png', 'assets/polizia.png', 'assets/logo-polizia-turistica.png', 'assets/logo-csa-nuovo.jpeg', 'assets/icon-192.png', 'assets/icon-512.png', 'assets/icon-maskable-192.png', 'assets/icon-maskable-512.png', 'assets/apple-touch-icon.png', 'assets/favicon.ico', 'assets/favicon-16.png', 'assets/favicon-32.png', 'assets/favicon-48.png', 'assets/static-demo.css', 'scripts/static-demos.js', 'scripts/static-field-suggestions.js', 'scripts/operative-rules.js', 'scripts/static-demo-ui.js', 'scripts/taxi-collettivo.js', 'scripts/static-catalog.js', 'scripts/static-catalog-ui.js', 'scripts/revision-g01-g43.js', 'scripts/revision-seconda-parte.js', 'scripts/revision-pausa-caldo.js', 'scripts/revision-equini-835.js', 'scripts/revision-terza.js', 'scripts/revision-ncc-prima.js', 'scripts/revision-ultime.js'];
+const CORE = ['index.html', 'manifest.webmanifest', 'assets/polizia-locale-napoli.png', 'assets/polizia.png', 'assets/logo-polizia-turistica.png', 'assets/logo-csa-nuovo.jpeg', 'assets/icon-192.png', 'assets/icon-512.png', 'assets/icon-maskable-192.png', 'assets/icon-maskable-512.png', 'assets/apple-touch-icon.png', 'assets/favicon.ico', 'assets/favicon-16.png', 'assets/favicon-32.png', 'assets/favicon-48.png', 'assets/static-demo.css', 'scripts/static-demos.js', 'scripts/static-field-suggestions.js', 'scripts/operative-rules.js', 'scripts/static-demo-ui.js', 'scripts/taxi-collettivo.js', 'scripts/static-catalog.js', 'scripts/static-catalog-ui.js', 'scripts/revision-g01-g43.js', 'scripts/revision-seconda-parte.js', 'scripts/revision-pausa-caldo.js', 'scripts/revision-equini-835.js', 'scripts/revision-terza.js', 'scripts/revision-ncc-prima.js', 'scripts/revision-ultime.js', 'scripts/atti-automatici.js'];
 const DOCS = new Set([
   'allegati/Fonti_NCC_prima_parte_1.8.15.txt',
   'allegati/NCC_DD4_2026_vidimazione_originale.pdf',
