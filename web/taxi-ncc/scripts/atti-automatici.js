@@ -1,5 +1,5 @@
-/* Bozza operativa: gli atti previsti dalla scheda sono già nel testo.
-   Il testo è modificabile: prima della copia vanno eliminati gli atti non eseguiti. */
+/* Testo standard di consultazione, in sola lettura.
+   Il collega trascrive nel proprio verbale soltanto le diciture pertinenti. */
 (function () {
   'use strict';
   const w = window;
@@ -52,7 +52,7 @@
     const choice = Number(section.querySelector('[name="terza-choice"]:checked')?.value || 0);
     const category = model.options[choice - 1]?.category || model.category;
     const acts = model.acts.filter(a => (!a.category || a.category === category));
-    // Il titolo locale è una bozza per Napoli: l'operatore elimina la frase se il titolo proviene da altro Comune.
+    // Il titolo locale è riferito a Napoli: trascrivere solo se pertinente al titolo verificato.
     return w.prontuarioTerzaFormula(item, type, choice, acts.map(a => a.id), false, {napoli: true});
   }
   const actSelectors = '[data-revision-act],[data-seconda-act],[data-seconda-verbale],[data-terza-act],[data-terza-verbale],[data-terza-napoli],[data-local-act]';
@@ -70,21 +70,22 @@
       if (/attestazioni selezionate|Usare solo la voce pertinente|Compilare lo stato degli adempimenti/i.test(n.textContent)) n.remove();
     });
     const text = automatic(item, roadType, section);
-    if (text === null) return;
     const part = section.querySelector('.staticFormulaPart');
-    if (!part) return;
-    part.textContent = text;
-    part.dataset.copyText = text;
-    part.setAttribute('contenteditable', 'plaintext-only');
-    part.setAttribute('role', 'textbox');
-    part.setAttribute('aria-label', 'Testo modificabile del verbale');
-    part.setAttribute('aria-multiline', 'true');
-    part.classList.add('automaticFormulaEditor');
+    if (text !== null && part) {
+      part.textContent = text;
+      part.dataset.copyText = text;
+    }
+    // Il testo è un modello da consultare: nessun editor o comando di copia.
+    section.querySelector('#copyFormula')?.remove();
+    section.querySelectorAll('[contenteditable]').forEach(n => n.removeAttribute('contenteditable'));
+    const heading = section.querySelector('h3');
+    if (heading) heading.textContent = /relazione/i.test(heading.textContent)
+      ? 'Testo standard della relazione' : 'Testo standard del verbale';
     if (!section.querySelector('.automaticFormulaHint')) {
       const hint = document.createElement('p');
       hint.className = 'muted automaticFormulaHint';
-      hint.textContent = 'Bozza modificabile: elimina le frasi sugli atti non eseguiti o non applicabili prima di copiare.';
-      part.closest('.formulaText').after(hint);
+      hint.textContent = 'Trascrivere solo le diciture pertinenti ai fatti accertati e agli atti effettivamente eseguiti.';
+      section.querySelector('.formulaText')?.after(hint);
     }
   }
   const render = w.renderSanction;
@@ -96,11 +97,7 @@
   document.addEventListener('change', event => {
     if (event.target.matches('[name="seconda-variant"],[name="terza-choice"]')) enhance();
   });
-  document.addEventListener('input', event => {
-    const part = event.target.closest('.automaticFormulaEditor');
-    if (part) part.dataset.copyText = part.innerText.trim();
-  });
   const style = document.createElement('style');
-  style.textContent = '.automaticFormulaEditor{white-space:pre-wrap;min-height:3em;outline:none;border-radius:6px}.automaticFormulaEditor:focus{box-shadow:0 0 0 2px #18747b}.automaticFormulaHint{font-size:.9rem;margin:.5rem 0}';
+  style.textContent = '.automaticFormulaHint{font-size:.9rem;margin:.5rem 0}';
   document.head.append(style);
 })();

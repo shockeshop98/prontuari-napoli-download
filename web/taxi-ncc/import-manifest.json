@@ -56,11 +56,11 @@
     "version.json": "2e0ba3aa030ab8e4e92d66357492fea0c41e567e1527d84667468a1681ef2a5d",
     "sw.js": "20ff966d91e03aacfe8e255dc3e6558af67e8f44b5b876587f1855c92796b5dd"
   },
-  "integrated_index_sha256": "db9785eb6ce1a50340336768462269154b97b58f7d3296acddcc9eb7f4310c9d",
-  "integrated_sw_sha256": "bd43dd5d670a7946f21d3ed0beae823e5ec48c08fa3ddd843d10bd2324b8df14",
-  "local_presentation_revision": "1.1.15",
-  "integrated_version_sha256": "95bd3e490e608e1ff9fdaeadb0e421de6a510b3fe393c64cb8ba911c4f62cc41",
+  "integrated_index_sha256": "155dde8c71644dd83fcea3aa61ebff39adee0a057d6a5e5b418644e4e3b47b69",
+  "integrated_sw_sha256": "f98138c212501fa5de75d8270beaa3d7ffc0a642be69a6091f1488febf2f047d",
+  "local_presentation_revision": "1.1.16",
+  "integrated_version_sha256": "b7521fc68bf3e0ce01b0282bac7b2c9e1503b65b1e9a122c97cd75617741608b",
   "local_additions": {
-    "scripts/atti-automatici.js": "7be73bca5c531bcc8150ec986e7b36f076e533e2345595fe85ef02a5954c9468"
+    "scripts/atti-automatici.js": "5995020388472eb66b55ba8c2314d227c87731bc058059251ada09de3a232a10"
   }
 }
