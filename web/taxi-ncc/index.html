@@ -650,4 +650,10 @@ if(typeof document!=='undefined'){
  document.addEventListener('change',()=>queueMicrotask(sync));
 }
 })();
-</script></body></html>
+</script><!-- navigation-taxi:start --><script id="napoli-navigation-entry">
+(function(){
+ const section=new URLSearchParams(location.search).get('sezione');
+ const views={attivita:'help',indice:'index',fonti:'sources'};
+ if(section&&Object.prototype.hasOwnProperty.call(views,section))showView(views[section],false);
+})();
+</script><!-- navigation-taxi:end --></body></html>
