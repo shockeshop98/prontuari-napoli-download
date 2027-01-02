@@ -1,0 +1,1751 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "kind": "ric-scheda",
+      "id": "N01",
+      "code": "N01",
+      "title": "CIN non ottenuto",
+      "group": "Codici e annunci",
+      "search": "senza cin manca cin cin assente codice identificativo nazionale non attribuito non assegnato bdsr struttura mancante"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "N02",
+      "code": "N02",
+      "title": "CIN non esposto o assente nell’annuncio",
+      "group": "Codici e annunci",
+      "search": "cin non esposto cin assente mancante manca targhetta targa cartello insegna annuncio online booking airbnb pubblicita codice fuori ingresso"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "N03",
+      "code": "N03",
+      "title": "Estintori o rilevatori mancanti/non conformi",
+      "group": "Sicurezza",
+      "search": "estintore estintori mancante assente antincendio rilevatore rivelatore gas monossido carbonio sensore co allarme"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "N04",
+      "code": "N04",
+      "title": "Locazione imprenditoriale esercitata senza SCIA",
+      "group": "Avvio e titolo",
+      "search": "senza scia scia assente scia mancante scia inesistente manca scia non presentata presentazione omessa autorizzazione licenza permesso impresa abusiva terzo appartamento tre appartamenti terzo alloggio tre alloggi terza unità due appartamenti 3 appartamenti 3 alloggi"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "R01",
+      "code": "R01",
+      "title": "Struttura in esercizio senza SCIA regolare",
+      "group": "Avvio e titolo",
+      "search": "senza scia scia assente scia mancante scia inesistente manca scia non presentata presentazione omessa autorizzazione licenza permesso abusivo abusiva"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "R02",
+      "code": "R02",
+      "title": "Capacità ricettiva superata",
+      "group": "Camere e posti letto",
+      "search": "sovrannumero sovraffollamento sovracapacita camera aggiuntiva camere aggiuntive camera in piu camere in piu 4 camere 8 letti extra letti letto aggiunto letto in piu posto letto in piu eccedenza posti letto in piu cameretta vano difformita planimetria capienza"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "R03",
+      "code": "R03",
+      "title": "Tabella o cartellini prezzi non esposti",
+      "group": "Prezzi e tariffe",
+      "search": "listino prezzi tariffa tariffe cartellino cartello cartelli manca mancante omessa esposizione esposti esposta"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "R04",
+      "code": "R04",
+      "title": "Prezzo applicato superiore a quello comunicato",
+      "group": "Prezzi e tariffe",
+      "search": "sovrapprezzo prezzo piu alto pagato chiesto tariffa maggiore dichiarata listino"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "R05",
+      "code": "R05",
+      "title": "Prezzi non comunicati nei termini",
+      "group": "Prezzi e tariffe",
+      "search": "comunicazione prezzi tardiva mancata invio dichiarazione tariffe sinfonia"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "R06",
+      "code": "R06",
+      "title": "Pubblicità difforme dai dati dichiarati",
+      "group": "Codici e annunci",
+      "search": "pubblicita ingannevole difforme annuncio online booking airbnb servizi falsi"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "R07",
+      "code": "R07",
+      "title": "B&B in esercizio senza SCIA regolare",
+      "group": "Avvio e titolo",
+      "search": "senza scia scia assente scia mancante scia inesistente manca scia non presentata presentazione omessa autorizzazione licenza permesso abusivo abusiva"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "R08",
+      "code": "R08",
+      "title": "Tabella delle tariffe non esposta",
+      "group": "Prezzi e tariffe",
+      "search": "listino prezzi tariffa tariffe cartellino cartello tabella prezzi manca mancante omessa esposizione esposti esposta"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "R09",
+      "code": "R09",
+      "title": "Prezzo applicato superiore a quello esposto",
+      "group": "Prezzi e tariffe",
+      "search": "sovrapprezzo prezzo piu alto pagato chiesto tariffa maggiore esposta tabella listino"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "R10",
+      "code": "R10",
+      "title": "Capacità ricettiva superata",
+      "group": "Camere e posti letto",
+      "search": "sovrannumero sovraffollamento sovracapacita camera aggiuntiva camere aggiuntive camera in piu camere in piu 4 camere 8 letti extra letti letto aggiunto letto in piu posto letto in piu eccedenza posti letto in piu cameretta vano difformita planimetria capienza"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "R11",
+      "code": "R11",
+      "title": "CUSR non utilizzato, errato o ingannevole",
+      "group": "Codici e annunci",
+      "search": "codice regionale cir cusr annuncio online booking airbnb pubblicita manca omesso assente"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "R13",
+      "code": "R13",
+      "title": "Flussi statistici non comunicati",
+      "group": "Flussi turistici",
+      "search": "statistica statistiche istat sinfonia flussi presenze ospiti arrivi partenze rilevatore turistico"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "R12",
+      "code": "R12",
+      "title": "Locazione breve: comunicazione dovuta al Comune omessa",
+      "group": "Avvio e titolo",
+      "search": "mancata comunicazione non imprenditoriale privato senza comunicazione non comunicata suap"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "C01",
+      "code": "C01",
+      "title": "Informazione sull’imposta di soggiorno mancante",
+      "group": "Imposta di soggiorno",
+      "search": "tassa soggiorno imposta soggiorno tabella tassa cartello informazioni esenzioni tributo tourist tax informativa mancata omessa esposizione"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "C02",
+      "code": "C02",
+      "title": "Iscrizione al sistema imposta di soggiorno omessa",
+      "group": "Imposta di soggiorno",
+      "search": "geis tourist tax tassa soggiorno imposta soggiorno mancata iscrizione censimento registrazione non registrato"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "C03",
+      "code": "C03",
+      "title": "Legionella: prevenzione e controlli omessi",
+      "group": "Sicurezza",
+      "search": "legionellosi legionella documento valutazione rischio registro manutenzione controlli analisi acqua campionamento responsabile autocontrollo certificato legionella ordinanza 224"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "V03",
+      "code": "V03",
+      "title": "Dichiarazioni o riversamenti omessi: regime tributario",
+      "group": "Imposta di soggiorno",
+      "search": "tassa imposta soggiorno geis tourist tax tributo pagamento omesso versamento riversamento dichiarazione trimestrale annuale mancata"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "P01",
+      "code": "P01",
+      "title": "Alloggiati Web: comunicazione ospiti omessa o tardiva",
+      "group": "Pubblica sicurezza",
+      "search": "questura tulps schedine alloggiati web ospite ospiti comunicazione nominativi mancata omessa registrazione ps 109"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "P02",
+      "code": "P02",
+      "title": "Identificazione ospiti irregolare",
+      "group": "Pubblica sicurezza",
+      "search": "checkin check in self check in keybox key box serratura codice remoto riconoscimento de visu documento identità videocollegamento"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "V01",
+      "code": "V01",
+      "title": "B&B o locazione: flussi statistici omessi",
+      "group": "Flussi turistici",
+      "search": "sinfonia istat statistica rilevatore turistico arrivi presenze flussi ospiti c59 omissione mancata comunicazione"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "V02",
+      "code": "V02",
+      "title": "B&B: requisiti o residenza/domicilio non rispettati",
+      "group": "Requisiti e SUAP",
+      "search": "residenza domicilio titolare colazione bagno metratura superficie requisiti agibilita difformita camere marchio b&b"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "V04",
+      "code": "V04",
+      "title": "B&B: prezzi non comunicati",
+      "group": "Prezzi e tariffe",
+      "search": "comunicazione prezzi tardiva mancata invio dichiarazione tariffe sinfonia"
+    },
+    {
+      "kind": "ric-scheda",
+      "id": "V05",
+      "code": "V05",
+      "title": "Locazione imprenditoriale: impianti non conformi",
+      "group": "Sicurezza",
+      "search": "impianto impianti elettrico gas conformità dichiarazione conformita dico sicurezza impiantistica"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "abusivo",
+      "type": "Taxi",
+      "code": "G01",
+      "title": "Taxi abusivo: licenza non conseguita, sospesa o revocata – prima violazione verificata",
+      "group": "Licenza / autorizzazione",
+      "search": "CdS art.86 c.2; L.21/1992 art.8 abusivismo taxi abusivo senza licenza licenza revocata licenza sospesa titolo mai ottenuto"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "abusivo2",
+      "type": "Taxi",
+      "code": "G02",
+      "title": "Servizio taxi senza licenza - seconda violazione nel triennio",
+      "group": "Licenza / autorizzazione",
+      "search": "CdS art.86 c.2; L.21/1992 art.8 taxi abusivo recidivo seconda volta reiterazione licenza triennio tre anni"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "rifiuto-prima",
+      "type": "Taxi",
+      "code": "G03-01",
+      "title": "Taxi: rifiuto della corsa senza motivo legittimo – prima violazione",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.86 c.3; L.21/1992 art.2; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. o non mi porta non vuole portare cliente rifiuta corsa tragitto breve corsa troppo corta non carica passeggero rifiuta viaggio"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "rifiuto-seconda",
+      "type": "Taxi",
+      "code": "G03-02",
+      "title": "Taxi: rifiuto della corsa senza motivo legittimo – seconda violazione",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.86 c.3; L.21/1992 art.2; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. o non mi porta non vuole portare cliente rifiuta corsa tragitto breve corsa troppo corta non carica passeggero rifiuta viaggio"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "rifiuto-terza",
+      "type": "Taxi",
+      "code": "G03-03",
+      "title": "Taxi: rifiuto della corsa senza motivo legittimo – terza violazione",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.86 c.3; L.21/1992 art.2; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. o non mi porta non vuole portare cliente rifiuta corsa tragitto breve corsa troppo corta non carica passeggero rifiuta viaggio"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "rifiuto-quarta-successiva",
+      "type": "Taxi",
+      "code": "G03-04",
+      "title": "Taxi: rifiuto della corsa senza motivo legittimo – quarta o successiva violazione",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.86 c.3; L.21/1992 art.2; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. o non mi porta non vuole portare cliente rifiuta corsa tragitto breve corsa troppo corta non carica passeggero rifiuta viaggio"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "tariffe-fascia-1",
+      "type": "Taxi",
+      "code": "G04-01",
+      "title": "Tariffa amministrata non rispettata – prima violazione",
+      "group": "Tariffe e ricevuta",
+      "search": "CdS art.86 c.3; L.21/1992 art.2 c.1; Regolamento comunale (delibera C.C. n. 80/2005), art. 21 e 23 c. 2 let. e"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "tariffe-fascia-2",
+      "type": "Taxi",
+      "code": "G04-02",
+      "title": "Tariffa amministrata non rispettata – seconda violazione",
+      "group": "Tariffe e ricevuta",
+      "search": "CdS art.86 c.3; L.21/1992 art.2 c.1; Regolamento comunale (delibera C.C. n. 80/2005), art. 21 e 23 c. 2 let. e"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "tariffe-fascia-3",
+      "type": "Taxi",
+      "code": "G04-03",
+      "title": "Tariffa amministrata non rispettata – terza violazione",
+      "group": "Tariffe e ricevuta",
+      "search": "CdS art.86 c.3; L.21/1992 art.2 c.1; Regolamento comunale (delibera C.C. n. 80/2005), art. 21 e 23 c. 2 let. e"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "tariffe-fascia-4",
+      "type": "Taxi",
+      "code": "G04-04",
+      "title": "Tariffa amministrata non rispettata – quarta o successiva violazione",
+      "group": "Tariffe e ricevuta",
+      "search": "CdS art.86 c.3; L.21/1992 art.2 c.1; Regolamento comunale (delibera C.C. n. 80/2005), art. 21 e 23 c. 2 let. e"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "prelievofuori-fascia-1",
+      "type": "Taxi",
+      "code": "G05-01",
+      "title": "Taxi di altro Comune: inizio del servizio fuori dall’area autorizzata – prima violazione",
+      "group": "Prelievo e posteggio",
+      "search": "CdS art.86 c.3; L.21/1992 artt.2, 4 c.5, 5-bis c.1-bis e 11 c.2 prende cliente fuori comune fuori territorio preleva passeggero area comunale"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "prelievofuori-fascia-2",
+      "type": "Taxi",
+      "code": "G05-02",
+      "title": "Taxi di altro Comune: inizio del servizio fuori dall’area autorizzata – seconda violazione",
+      "group": "Prelievo e posteggio",
+      "search": "CdS art.86 c.3; L.21/1992 artt.2, 4 c.5, 5-bis c.1-bis e 11 c.2 prende cliente fuori comune fuori territorio preleva passeggero area comunale"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "prelievofuori-fascia-3",
+      "type": "Taxi",
+      "code": "G05-03",
+      "title": "Taxi di altro Comune: inizio del servizio fuori dall’area autorizzata – terza violazione",
+      "group": "Prelievo e posteggio",
+      "search": "CdS art.86 c.3; L.21/1992 artt.2, 4 c.5, 5-bis c.1-bis e 11 c.2 prende cliente fuori comune fuori territorio preleva passeggero area comunale"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "prelievofuori-fascia-4",
+      "type": "Taxi",
+      "code": "G05-04",
+      "title": "Taxi di altro Comune: inizio del servizio fuori dall’area autorizzata – quarta o successiva violazione",
+      "group": "Prelievo e posteggio",
+      "search": "CdS art.86 c.3; L.21/1992 artt.2, 4 c.5, 5-bis c.1-bis e 11 c.2 prende cliente fuori comune fuori territorio preleva passeggero area comunale"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "omologazione-fascia-1",
+      "type": "Taxi",
+      "code": "G06-01",
+      "title": "Tassametro assente o non omologato – prima violazione",
+      "group": "Tassametro",
+      "search": "CdS art.86 c.3; L.21/1992 art.12 c.1; Regolamento comunale (delibera C.C. n. 80/2005), art. 22 tassametro assente manca tassametro non omologato apparecchio senza omologazione"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "omologazione-fascia-2",
+      "type": "Taxi",
+      "code": "G06-02",
+      "title": "Tassametro assente o non omologato – seconda violazione",
+      "group": "Tassametro",
+      "search": "CdS art.86 c.3; L.21/1992 art.12 c.1; Regolamento comunale (delibera C.C. n. 80/2005), art. 22 tassametro assente manca tassametro non omologato apparecchio senza omologazione"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "omologazione-fascia-3",
+      "type": "Taxi",
+      "code": "G06-03",
+      "title": "Tassametro assente o non omologato – terza violazione",
+      "group": "Tassametro",
+      "search": "CdS art.86 c.3; L.21/1992 art.12 c.1; Regolamento comunale (delibera C.C. n. 80/2005), art. 22 tassametro assente manca tassametro non omologato apparecchio senza omologazione"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "omologazione-fascia-4",
+      "type": "Taxi",
+      "code": "G06-04",
+      "title": "Tassametro assente o non omologato – quarta o successiva violazione",
+      "group": "Tassametro",
+      "search": "CdS art.86 c.3; L.21/1992 art.12 c.1; Regolamento comunale (delibera C.C. n. 80/2005), art. 22 tassametro assente manca tassametro non omologato apparecchio senza omologazione"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "avvisi-fascia-1",
+      "type": "Taxi",
+      "code": "G07-01",
+      "title": "Avvisi tariffari assenti o non leggibili – prima violazione",
+      "group": "Tariffe e ricevuta",
+      "search": "CdS art.86 c.3; L.21/1992 art.12 c.2; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. b tariffario listino prezzi tariffe non esposte supplementi non leggibili tabella prezzi assente"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "avvisi-fascia-2",
+      "type": "Taxi",
+      "code": "G07-02",
+      "title": "Avvisi tariffari assenti o non leggibili – seconda violazione",
+      "group": "Tariffe e ricevuta",
+      "search": "CdS art.86 c.3; L.21/1992 art.12 c.2; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. b tariffario listino prezzi tariffe non esposte supplementi non leggibili tabella prezzi assente"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "avvisi-fascia-3",
+      "type": "Taxi",
+      "code": "G07-03",
+      "title": "Avvisi tariffari assenti o non leggibili – terza violazione",
+      "group": "Tariffe e ricevuta",
+      "search": "CdS art.86 c.3; L.21/1992 art.12 c.2; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. b tariffario listino prezzi tariffe non esposte supplementi non leggibili tabella prezzi assente"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "avvisi-fascia-4",
+      "type": "Taxi",
+      "code": "G07-04",
+      "title": "Avvisi tariffari assenti o non leggibili – quarta o successiva violazione",
+      "group": "Tariffe e ricevuta",
+      "search": "CdS art.86 c.3; L.21/1992 art.12 c.2; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. b tariffario listino prezzi tariffe non esposte supplementi non leggibili tabella prezzi assente"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "prezzo-fascia-1",
+      "type": "Taxi",
+      "code": "G08-01",
+      "title": "Corrispettivo della corsa non conforme – prima violazione",
+      "group": "Tariffe e ricevuta",
+      "search": "CdS art.86 c.3; L.21/1992 art.13 c.1; Regolamento comunale (delibera C.C. n. 80/2005), art. 21 e 23 c. 2 let. e prezzo eccessivo troppo caro chiede di piu sovrapprezzo maggiorazione importo sbagliato somma richiesta tariffa gonfiata tariffa fissa predeterminata minivan"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "prezzo-fascia-2",
+      "type": "Taxi",
+      "code": "G08-02",
+      "title": "Corrispettivo della corsa non conforme – seconda violazione",
+      "group": "Tariffe e ricevuta",
+      "search": "CdS art.86 c.3; L.21/1992 art.13 c.1; Regolamento comunale (delibera C.C. n. 80/2005), art. 21 e 23 c. 2 let. e prezzo eccessivo troppo caro chiede di piu sovrapprezzo maggiorazione importo sbagliato somma richiesta tariffa gonfiata tariffa fissa predeterminata minivan"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "prezzo-fascia-3",
+      "type": "Taxi",
+      "code": "G08-03",
+      "title": "Corrispettivo della corsa non conforme – terza violazione",
+      "group": "Tariffe e ricevuta",
+      "search": "CdS art.86 c.3; L.21/1992 art.13 c.1; Regolamento comunale (delibera C.C. n. 80/2005), art. 21 e 23 c. 2 let. e prezzo eccessivo troppo caro chiede di piu sovrapprezzo maggiorazione importo sbagliato somma richiesta tariffa gonfiata tariffa fissa predeterminata minivan"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "prezzo-fascia-4",
+      "type": "Taxi",
+      "code": "G08-04",
+      "title": "Corrispettivo della corsa non conforme – quarta o successiva violazione",
+      "group": "Tariffe e ricevuta",
+      "search": "CdS art.86 c.3; L.21/1992 art.13 c.1; Regolamento comunale (delibera C.C. n. 80/2005), art. 21 e 23 c. 2 let. e prezzo eccessivo troppo caro chiede di piu sovrapprezzo maggiorazione importo sbagliato somma richiesta tariffa gonfiata tariffa fissa predeterminata minivan"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "100m",
+      "type": "Taxi",
+      "code": "G09",
+      "title": "Prelievo a meno di 100 metri dal posteggio",
+      "group": "Prelievo e posteggio",
+      "search": "Regolamento comunale (delibera C.C. n. 80/2005), art. 4 c.5 cento metri vicino posteggio prende cliente cento metri stallo"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "segni",
+      "type": "Taxi",
+      "code": "G16",
+      "title": "Segni distintivi taxi irregolari",
+      "group": "Documenti",
+      "search": "Regolamento comunale (delibera C.C. n. 80/2005), art. 17 c.1 e e c.3; art.29 c. 2 let. a numero licenza sportello adesivi stemma contrassegni taxi"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "scortadoppio",
+      "type": "Taxi",
+      "code": "G17",
+      "title": "Uso del taxi proprio durante assegnazione auto di scorta",
+      "group": "Licenza / autorizzazione",
+      "search": "Regolamento comunale (delibera C.C. n. 80/2005), art. 18 c.5; art.29 c. 2 let. d e c.4 auto scorta sostitutiva usa anche taxi proprio doppio veicolo"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "scortaallestimento",
+      "type": "Taxi",
+      "code": "G18",
+      "title": "Allestimento irregolare dell’auto di scorta",
+      "group": "Documenti",
+      "search": "Regolamento comunale (delibera C.C. n. 80/2005), art. 18 c.7; art.29 c. 2 let. a auto scorta sostitutiva allestimento adesivi segni irregolari"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "posti",
+      "type": "Taxi",
+      "code": "G22",
+      "title": "Rifiuto di occupazione dei posti omologati",
+      "group": "Corsa e pagamento",
+      "search": "Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. e; art.29 c. 2 let. a"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "turno",
+      "type": "Taxi",
+      "code": "G23",
+      "title": "Taxi: servizio fuori turno o turno assegnato non svolto",
+      "group": "Turno e cambio",
+      "search": "Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. f; art.29 c. 2 let. c e c.4 fuori turno orario servizio non rispetta turno lavora oltre orario tabella turnazione"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "fila",
+      "type": "Taxi",
+      "code": "G24",
+      "title": "Non rispetto dell’ordine di fila nel posteggio",
+      "group": "Prelievo e posteggio",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale artt.4 c.3 e 23 c.1 let. g; art.29 c.2 let. a ordine fila taxi posteggio turno precedenza arrivo scavalca supera salta fila vetture ordine fila taxi posteggio turno precedenza arrivo scavalca supera salta fila vetture"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "avariasostituzione",
+      "type": "Taxi",
+      "code": "G26",
+      "title": "Mancata richiesta di sostituzione per avaria",
+      "group": "Corsa e pagamento",
+      "search": "Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. i; art.24; art.29 c. 2 let. a guasto auto avaria non chiama altro taxi sostituzione veicolo"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "guidaurbana",
+      "type": "Taxi",
+      "code": "G29",
+      "title": "Guida della città prevista dal regolamento assente",
+      "group": "Documenti",
+      "search": "Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. p"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "segnaleluminoso",
+      "type": "Taxi",
+      "code": "G34",
+      "title": "Segnale Taxi non illuminato quando prescritto",
+      "group": "Documenti",
+      "search": "Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. k; art.29 c. 2 let. a luce taxi sul tetto spenta insegna non illuminata"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "percorso",
+      "type": "Taxi",
+      "code": "G36",
+      "title": "Percorso diverso dalla via più breve",
+      "group": "Corsa e pagamento",
+      "search": "Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 2 let. a; art.29 c. 2 let. a giro lungo fa un giro piu lungo allunga strada tragitto percorso deviazione strada piu lunga"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "sostafuori",
+      "type": "Taxi",
+      "code": "G43",
+      "title": "Sosta a scopo di nolo fuori posteggio",
+      "group": "Prelievo e posteggio",
+      "search": "Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 2 let. m; art.29 c. 2 let. b parcheggia fuori posteggio aspetta clienti fuori stallo attesa nolo"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "disco",
+      "type": "Taxi",
+      "code": "G46",
+      "title": "Pausa al posteggio: disco orario o posizione nello stallo",
+      "group": "Turno e cambio",
+      "search": "CdS art. 86 c. 3-bis; ordinanza sindacale prot. n. 11 del 7 giugno 2010 pausa cinque 5 stalli due 2 tassisti trenta 30 minuti ultimi due posti disponibili parabrezza disco scali aeroportuali ferroviari segnaletica 1003 protocollo 11 2010 pausa pranzo sosta pausa disco orario ora arrivo cartellino pausa manca disco ultimo posto stallo posizione pausa"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "pausaoltre",
+      "type": "Taxi",
+      "code": "G47",
+      "title": "Pausa al posteggio oltre il tempo consentito",
+      "group": "Turno e cambio",
+      "search": "CdS art. 86 c. 3-bis; ordinanza sindacale prot. n. 11 del 7 giugno 2010 pausa cinque 5 stalli due 2 tassisti trenta 30 minuti ultimi due posti disponibili parabrezza disco scali aeroportuali ferroviari segnaletica 1003 protocollo 11 2010 pausa pranzo troppo lunga supera tempo sosta pausa oltre durata"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "vetrofonia",
+      "type": "Taxi",
+      "code": "G48",
+      "title": "Cambio turno: cartellini identificativi non esposti",
+      "group": "Turno e cambio",
+      "search": "CdS art. 86 c. 3-bis; O.D. n. 178 del 13/02/2019, punto 3.D.2 adesivo cambio turno vetrofania vetrofonia cambio conducente cartello cambio turno scritta parabrezza"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "sostaturnofuori",
+      "type": "Taxi",
+      "code": "G49",
+      "title": "Taxi fuori servizio nello stallo riservato",
+      "group": "Prelievo e posteggio",
+      "search": "CdS art. 158, comma 2, let. d e comma 5-bis; CdS art. 159, comma 1, let. b; CdS art. 126-bis e tabella allegata; D.Lgs. 19 novembre 1997, n. 422, art. 14, comma 6; Regolamento comunale (delibera C.C. n. 80/2005), art. 26 fuori servizio fuori turno parcheggiato stallo riservato posteggio occupato"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "collettivo",
+      "type": "Taxi",
+      "code": "G50",
+      "title": "Taxi collettivo: mancata partenza oltre 15 minuti",
+      "group": "Prelievo e posteggio",
+      "search": "CdS art. 86, comma 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 19, comma 4; O.D. n. 1 del 16/04/2019, punto 4.3; O.D. n. 10 del 01/12/2025; O.D. n. 9 del 06/08/2026 taxi collettivo attesa tempi quindici minuti 15 minuti arrivo primi tre passeggeri cinque minuti 5 minuti coordinamento"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "collettivostalli",
+      "type": "Taxi",
+      "code": "G52",
+      "title": "Taxi collettivo in stallo non consentito",
+      "group": "Prelievo e posteggio",
+      "search": "CdS art. 86, comma 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 19; O.D. n. 1 del 16/04/2019; O.D. n. 10 del 01/12/2025; O.D. n. 9 del 06/08/2026 taxi collettivo parcheggio stallo vietato posteggio non consentito"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "attivazione",
+      "type": "Taxi",
+      "code": "I01",
+      "title": "Tassametro non attivato durante il servizio",
+      "group": "Tassametro",
+      "search": "Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. m; art.29 c. 2 let. c e c.4 tassametro spento non acceso non parte non avviato non attivato corsa senza tassametro non accende tassametro"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "sostituzionecomunicazione",
+      "type": "Taxi",
+      "code": "I09",
+      "title": "Sostituzione taxi con comunicazione irregolare",
+      "group": "Chi guida",
+      "search": "CdS art. 86 c. 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 7 sostituto sostituzione guida comunicazione ritardo permesso cambio conducente"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "radiopunti",
+      "type": "Taxi",
+      "code": "R01",
+      "title": "Prelievo radiotaxi fuori dal punto segnalato",
+      "group": "Prelievo e posteggio",
+      "search": "Regolamento comunale (delibera C.C. n. 80/2005), art. 4 c.6 radiotaxi chiamata radio prende cliente fuori punto segnalato appuntamento"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "coloretaxi",
+      "type": "Taxi",
+      "code": "R07",
+      "title": "Colore della vettura taxi non conforme",
+      "group": "Veicolo e insegne",
+      "search": "Regolamento comunale (delibera C.C. n. 80/2005), art. 17 c. 1 let. a colore auto bianco vernice carrozzeria taxi"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "insegnaassente",
+      "type": "Taxi",
+      "code": "R08",
+      "title": "Contrassegno luminoso TAXI sul tetto assente",
+      "group": "Veicolo e insegne",
+      "search": "CdS art.86 c.3-bis se condizione del titolo; Regolamento comunale (delibera C.C. n. 80/2005), art. 17 c. 1 let. b scritta taxi sul tetto insegna luminosa cappello fungo mancante"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "antinquinamento",
+      "type": "Taxi",
+      "code": "R11",
+      "title": "Dispositivo antinquinamento taxi mancante o difforme",
+      "group": "Veicolo e insegne",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 17 c. 1 let. h filtro antiparticolato scarico emissioni antinquinamento"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "scortadocumenti",
+      "type": "Taxi",
+      "code": "R13",
+      "title": "Documenti dell’auto di scorta non a bordo",
+      "group": "Licenza / autorizzazione",
+      "search": "CdS art.180 cc.3 e7; Regolamento comunale (delibera C.C. n. 80/2005), art.18 c.3 auto scorta sostitutiva documenti autorizzazione non a bordo"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "scortaordine",
+      "type": "Taxi",
+      "code": "R14",
+      "title": "Assegnazione auto di scorta senza registro o fuori ordine",
+      "group": "Licenza / autorizzazione",
+      "search": "CdS art. 86 c. 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 18 c. 4 e c. 8 let. c auto scorta registro assegnazione ordine concessione"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "scortacessione",
+      "type": "Taxi",
+      "code": "R15",
+      "title": "Auto di scorta ceduta o concessa a soggetti non ammessi",
+      "group": "Licenza / autorizzazione",
+      "search": "CdS art. 86 c. 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 18 c. 6 e c. 8 let. d auto scorta prestata ceduta concessa altra persona"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "sigillorimosso",
+      "type": "Taxi",
+      "code": "R19",
+      "title": "Sigillo tassametro rimosso senza autorizzazione",
+      "group": "Tassametro",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 22 cc.1 e 4 piombo sigillo tassametro mancante rotto tolto rimosso tagliato manomesso"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "officinatassametro",
+      "type": "Taxi",
+      "code": "R20",
+      "title": "Intervento sul tassametro effettuato da officina non autorizzata",
+      "group": "Tassametro",
+      "search": "CdS art. 86 c. 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 22 c. 4 e c. 5 riparazione tassametro officina non autorizzata manutenzione installatore"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "verificatassametro",
+      "type": "Taxi",
+      "code": "R21",
+      "title": "Tassametro non verificato dopo intervento o alla scadenza",
+      "group": "Tassametro",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 22 cc.3-4; Regolamento comunale (delibera C.C. n. 80/2005), art. 16 c.3 controllo periodico tassametro verifica scaduta dopo riparazione taratura"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "finecorsatassametro",
+      "type": "Taxi",
+      "code": "R26",
+      "title": "Tassametro non arrestato a fine corsa o importo non mostrato",
+      "group": "Tassametro",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. m; art.29 c. 2 let. c e c.4 fine corsa continua contare tassametro non fermato non mostra importo display fine viaggio"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "taxiprivatoinsegna",
+      "type": "Taxi",
+      "code": "R28",
+      "title": "Uso privato del taxi con insegna non occultata",
+      "group": "Veicolo e insegne",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 26; D.Lgs.422/1997 art.14 c.6 uso privato taxi fuori servizio insegna visibile copertura cappello"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "rcapubblica",
+      "type": "Taxi",
+      "code": "G10",
+      "title": "Polizza con uso privato anziché uso pubblico",
+      "group": "Documenti",
+      "search": "CdS art. 86 c. 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 5 c. 3 let. g assicurazione polizza rca uso privato uso pubblico copertura taxi assicurato come privato"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "conferimento",
+      "type": "Taxi",
+      "code": "G11",
+      "title": "Comunicazione di conferimento recesso o decadenza",
+      "group": "Licenza / autorizzazione",
+      "search": "CdS art. 86 c. 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 5 c. 7; art. 29 c. 2 let. a cooperativa consorzio conferimento licenza recesso comunicazione"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "disciplinare",
+      "type": "Taxi",
+      "code": "G12",
+      "title": "Inosservanza di un provvedimento sul titolo",
+      "group": "Licenza / autorizzazione",
+      "search": "CdS art. 86 c. 2; provvedimento specifico provvedimento licenza sospesa inosservanza prescrizione ufficio"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "vid",
+      "type": "Taxi",
+      "code": "G13",
+      "title": "Vidimazione quinquennale omessa",
+      "group": "Documenti",
+      "search": "CdS art. 86 c. 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 16 c. 1; art. 29 c. 2 let. b timbro vidimazione rinnovo licenza cinque anni quinquennale scaduta"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "visitatecnica",
+      "type": "Taxi",
+      "code": "G14",
+      "title": "Visita tecnica comunale omessa",
+      "group": "Documenti",
+      "search": "CdS art. 86 c. 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 16 c. 3 e c. 4 visita tecnica comunale collaudo controllo tecnico comune"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "licbordo",
+      "type": "Taxi",
+      "code": "G19",
+      "title": "Licenza o autorizzazione non a bordo",
+      "group": "Licenza / autorizzazione",
+      "search": "CdS art.180 cc.3 e7 licenza dimenticata a casa non esibisce licenza non porta documento autorizzazione originale copia titolo a bordo"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "correttezza",
+      "type": "Taxi",
+      "code": "G20",
+      "title": "Comportamento scorretto durante il servizio",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. c maleducato scortese insulti comportamento aggressivo litigio con cliente"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "ordiniagenti",
+      "type": "Taxi",
+      "code": "G21",
+      "title": "Inosservanza di disposizioni impartite dagli agenti",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. d non obbedisce disposizioni agenti ordine polizia indicazioni"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "pulizia",
+      "type": "Taxi",
+      "code": "G25",
+      "title": "Pulizia ed efficienza del veicolo",
+      "group": "Documenti",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. h auto sporca sporco pulizia igiene sedili condizioni veicolo efficienza"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "strumentazione",
+      "type": "Taxi",
+      "code": "G27",
+      "title": "Tassametro o contachilometri inefficienti",
+      "group": "Tassametro",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. l tassametro guasto rotto non funziona contachilometri guasto display bloccato"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "ricevuta-ordinaria",
+      "type": "Taxi",
+      "code": "G28-01",
+      "title": "Ricevuta ordinaria non rilasciata a fine corsa nonostante la richiesta",
+      "group": "Tariffe e ricevuta",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. n ricevuta scontrino ordinaria modello autorizzato tariffa fissa predeterminata scontrino ricevuta attestazione corsa non rilascia documento fiscale richiesta cliente modello non autorizzato compilazione incompleta tariffa fissa predeterminata"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "ricevuta-predeterminata",
+      "type": "Taxi",
+      "code": "G28-02",
+      "title": "Ricevuta della tariffa predeterminata non rilasciata prima della partenza",
+      "group": "Tariffe e ricevuta",
+      "search": "CdS art. 86 c. 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. n; art. 29 c. 2 let. a ricevuta scontrino predeterminata modello autorizzato tariffa fissa predeterminata scontrino ricevuta attestazione corsa non rilascia documento fiscale richiesta cliente modello non autorizzato compilazione incompleta tariffa fissa predeterminata"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "ricevuta-incompleta",
+      "type": "Taxi",
+      "code": "G28-04",
+      "title": "Ricevuta del modello comunale compilata in modo incompleto",
+      "group": "Tariffe e ricevuta",
+      "search": "CdS art. 86 c. 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. n; art. 29 c. 2 let. a ricevuta scontrino incompleta modello autorizzato tariffa fissa predeterminata scontrino ricevuta attestazione corsa non rilascia documento fiscale richiesta cliente modello non autorizzato compilazione incompleta tariffa fissa predeterminata"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "chiarimenti",
+      "type": "Taxi",
+      "code": "G30",
+      "title": "Chiarimenti sul prezzo non forniti",
+      "group": "Tariffe e ricevuta",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. q non spiega prezzo non chiarisce importo spiegazione tariffa richiesta"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "abbigliamento",
+      "type": "Taxi",
+      "code": "G31",
+      "title": "Abbigliamento non conforme al servizio",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. r vestiti abiti abbigliamento pantaloncini canottiera ciabatte decoro"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "comunicazioneritiri",
+      "type": "Taxi",
+      "code": "G32",
+      "title": "Sospensione patente o ritiro documento non comunicati",
+      "group": "Documenti",
+      "search": "CdS art. 86 c. 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. s ritiro patente sospesa carta circolazione non comunicato"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "tassametroavaria",
+      "type": "Taxi",
+      "code": "G33",
+      "title": "Prosecuzione della corsa con tassametro in avaria",
+      "group": "Tassametro",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. t continua corsa tassametro rotto guasto non funziona prosegue viaggio apparecchio avaria"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "oggettismarriti",
+      "type": "Taxi",
+      "code": "G35",
+      "title": "Oggetti dimenticati non restituiti o depositati",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. j portafoglio telefono cellulare borsa dimenticato oggetto perso smarrito non restituisce deposito oggetti rinvenuti"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "estranei",
+      "type": "Taxi",
+      "code": "G37",
+      "title": "Trasporto di persone estranee alla richiesta",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 2 let. b altro passeggero estraneo corsa condivisa non richiesta"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "animalipropri",
+      "type": "Taxi",
+      "code": "G38",
+      "title": "Animali del conducente in vettura",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 2 let. c cane gatto animale tassista conducente"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "interruzione",
+      "type": "Taxi",
+      "code": "G39",
+      "title": "Interruzione ingiustificata della corsa",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 2 let. d interrompe viaggio fa scendere cliente abbandona corsa"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "bagagli",
+      "type": "Taxi",
+      "code": "G40",
+      "title": "Rifiuto di bagagli entro la capienza",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 2 let. f valigia valigie bagaglio trolley borsa rifiuta caricare bagagli"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "accessibilita",
+      "type": "Taxi",
+      "code": "G41",
+      "title": "Rifiuto di ausili per la mobilità o cane guida",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 2 let. g disabile disabilita carrozzina sedia a rotelle stampelle deambulatore cane guida non vedente rifiuta trasporto"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "schiamazzi",
+      "type": "Taxi",
+      "code": "G42",
+      "title": "Schiamazzi o consumo di cibo al posteggio",
+      "group": "Prelievo e posteggio",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 2 let. i urla rumore mangia cibo pranzo posteggio schiamazzi"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "nonaut",
+      "type": "Taxi",
+      "code": "G44",
+      "title": "Conduzione consentita a persona non autorizzata",
+      "group": "Chi guida",
+      "search": "CdS art. 86 c. 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 6; art. 7; art. 23 c. 2 let. k; art. 29 c. 2 let. c e c. 4 guida altro conducente amico sostituto collaboratore non autorizzato prestanome"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "fumo",
+      "type": "Taxi",
+      "code": "G45",
+      "title": "Fumo durante la corsa",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 2 let. j fuma sigaretta sigarette fumo tassista conducente durante corsa"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "posref",
+      "type": "Taxi",
+      "code": "G53",
+      "title": "Rifiuto del pagamento elettronico",
+      "group": "Corsa e pagamento",
+      "search": "D.L.179/2012 art.15 cc.4 e4-bis; L.689/1981 (art.16 escluso) non accetta bancomat carta di credito carta di debito contactless carte pagamento elettronico vuole contanti solo cash pos spento pos rotto rifiuta pagare col cellulare"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "norole",
+      "type": "Taxi",
+      "code": "G54",
+      "title": "Esercizio senza iscrizione al ruolo conducenti",
+      "group": "Chi guida",
+      "search": "L.21/1992 art.6; L.R.10/2024 art.17 cc.3 e6, art.19 cc.3 e5, art.21 cc.1 e2; L.689/1981 art.16 iscrizione ruolo camera commercio cciaa albo conducenti non iscritto"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "stallipredisposti",
+      "type": "Taxi",
+      "code": "G55",
+      "title": "Sostava fuori dagli stalli autorizzati",
+      "group": "Prelievo e posteggio",
+      "search": "CdS art. 86 c. 3-bis; Regolamento comunale – delibera C.C. n. 80/2005, art. 4 c. 3 stalli predisposti comune posizionamento posteggio G55,stalli predisposti,mancato posizionamento,posteggio comunale"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "elencobordo",
+      "type": "Taxi",
+      "code": "R02",
+      "title": "Elenco di collaboratori e sostituti non allegato al titolo",
+      "group": "Chi guida",
+      "search": "CdS art. 86 c. 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 6 c. 4 lista nomi elenco sostituti collaboratori non a bordo allegato licenza"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "elencocomune",
+      "type": "Taxi",
+      "code": "R03",
+      "title": "Collaboratori o sostituti non comunicati al Comune",
+      "group": "Chi guida",
+      "search": "CdS art. 86 c. 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 6 c. 4 lista nomi sostituti collaboratori non comunicati al comune elenco"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "inizio60",
+      "type": "Taxi",
+      "code": "R05",
+      "title": "Servizio non iniziato nel termine di sessanta giorni",
+      "group": "Licenza / autorizzazione",
+      "search": "CdS art. 86 c. 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 15 c. 1 e c. 2; art. 32 licenza nuova inizio attivita sessanta giorni due mesi 60"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "nuovoveicolo10",
+      "type": "Taxi",
+      "code": "R06",
+      "title": "Vettura sostitutiva non immessa in servizio entro dieci giorni",
+      "group": "Licenza / autorizzazione",
+      "search": "CdS art. 86 c. 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 15 c. 4 cambio macchina auto sostituita dieci giorni 10 nuova vettura"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "bagagliaioidoneo",
+      "type": "Taxi",
+      "code": "R09",
+      "title": "Bagagliaio non idoneo alle dotazioni richieste",
+      "group": "Veicolo e insegne",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 17 c. 1 let. f bagagliaio vano bagagli portabagagli dotazioni"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "postiomologati",
+      "type": "Taxi",
+      "code": "R10",
+      "title": "Numero di posti omologati non conforme al regolamento",
+      "group": "Veicolo e insegne",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 17 c. 1 let. g sedili numero posti capienza omologazione veicolo"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "pubblicitaveicolo",
+      "type": "Taxi",
+      "code": "R12",
+      "title": "Pubblicità sul veicolo senza autorizzazione comunale",
+      "group": "Veicolo e insegne",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 17 c. 1 let. j reclame pubblicita adesivo sponsor cartellone auto senza permesso"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "sospensionenoncomunicata",
+      "type": "Taxi",
+      "code": "R22",
+      "title": "Sospensione del servizio non comunicata entro cinque giorni",
+      "group": "Licenza / autorizzazione",
+      "search": "CdS art. 86 c. 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 4; art. 7 c. 5 fermo servizio sospeso non comunicato cinque giorni"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "domiciliononcomunicato",
+      "type": "Taxi",
+      "code": "R23",
+      "title": "Cambio di domicilio non comunicato entro cinque giorni",
+      "group": "Licenza / autorizzazione",
+      "search": "CdS art. 86 c. 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 4 cambio indirizzo domicilio non comunicato trasferito casa"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "regolegestorearea",
+      "type": "Taxi",
+      "code": "R24",
+      "title": "Regole del gestore di area ferroviaria portuale o aeroportuale violate",
+      "group": "Prelievo e posteggio",
+      "search": "CdS art. 86 c. 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 5; art. 29 c. 6 aeroporto stazione porto gestore regole area"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "supplementoausili",
+      "type": "Taxi",
+      "code": "R25",
+      "title": "Supplemento richiesto per ausili di mobilità o cane guida",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 2 let. g disabile carrozzina cane guida supplemento sovrapprezzo ausili paga di piu maggiorazione"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "prezzocorsainterrotta",
+      "type": "Taxi",
+      "code": "R27",
+      "title": "Importo o supplementi indebiti dopo interruzione per avaria",
+      "group": "Tariffe e ricevuta",
+      "search": "CdS art.86 c.3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 24; art. 23 c. 2 let. e corsa interrotta guasto auto vuole intero importo supplementi viaggio incompleto"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "perditarequisiti",
+      "type": "Taxi",
+      "code": "R30",
+      "title": "Requisiti del titolare non più presenti",
+      "group": "Licenza / autorizzazione",
+      "search": "CdS art. 86 c. 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 5 c. 3; art. 30; art. 31 c. 1 let. a requisiti titolare residenza sede ruolo incompatibilita perdita"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "utentefumo",
+      "type": "Taxi",
+      "code": "R35",
+      "title": "Utente che fuma o mangia in vettura",
+      "group": "",
+      "search": "CdS art. 86 c. 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 6 let. a cliente utente passeggero fuma mangia sigaretta cibo"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "utenteanimali",
+      "type": "Taxi",
+      "code": "R37",
+      "title": "Utente che pretende trasporto di animale senza cautele",
+      "group": "",
+      "search": "CdS art. 86 c. 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 6 let. c cliente passeggero animale senza cautele cane gatto"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "utentesicurezza",
+      "type": "Taxi",
+      "code": "R38",
+      "title": "Utente che pretende trasporto di cose o animali non sicuro",
+      "group": "",
+      "search": "CdS art. 86 c. 3-bis; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 6 let. d cliente passeggero carico pericoloso trasporto non sicuro"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "taxi-collettivo-aeroporto-stazione-molo",
+      "type": "Taxi",
+      "code": "TC01",
+      "title": "Taxi collettivo — Aeroporto, Stazione Centrale, Molo Beverello",
+      "group": "Taxi collettivo",
+      "search": "Regolamento comunale – delibera C.C. n. 80/2005, art. 19; O.D. n. 1 del 16/04/2019; O.D. n. 10 del 01/12/2025; O.D. n. 9 del 06/08/2026 taxi sharing collettivo Alibus sei euro 6 euro aeroporto Capodichino Stazione Centrale Molo Beverello meno di sette posti sette posti"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "rcapubblica",
+      "type": "NCC",
+      "code": "G10",
+      "title": "Polizza con uso privato anziché uso pubblico",
+      "group": "Documenti",
+      "search": "CdS art. 85 c. 4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 5 c. 3 let. g assicurazione polizza rca uso privato uso pubblico copertura taxi assicurato come privato"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "conferimento",
+      "type": "NCC",
+      "code": "G11",
+      "title": "Comunicazione di conferimento recesso o decadenza",
+      "group": "Licenza / autorizzazione",
+      "search": "CdS art. 85 c. 4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 5 c. 7; art. 29 c. 2 let. a cooperativa consorzio conferimento licenza recesso comunicazione"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "disciplinare",
+      "type": "NCC",
+      "code": "G12",
+      "title": "Inosservanza di un provvedimento sul titolo",
+      "group": "Licenza / autorizzazione",
+      "search": "CdS art. 85 c. 4 provvedimento licenza sospesa inosservanza prescrizione ufficio"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "vid",
+      "type": "NCC",
+      "code": "G13",
+      "title": "Vidimazione quinquennale omessa",
+      "group": "Documenti",
+      "search": "CdS art. 85 c. 4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 16 c. 1; art. 29 c. 2 let. b timbro vidimazione rinnovo licenza cinque anni quinquennale scaduta"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "visitatecnica",
+      "type": "NCC",
+      "code": "G14",
+      "title": "Visita tecnica comunale omessa",
+      "group": "Documenti",
+      "search": "CdS art. 85 c. 4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 16 c. 3 e c. 4 visita tecnica comunale collaudo controllo tecnico comune"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "licbordo",
+      "type": "NCC",
+      "code": "G19",
+      "title": "Licenza o autorizzazione non a bordo",
+      "group": "Licenza / autorizzazione",
+      "search": "CdS art.180 cc.3 e7 licenza dimenticata a casa non esibisce licenza non porta documento autorizzazione originale copia titolo a bordo"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "correttezza",
+      "type": "NCC",
+      "code": "G20",
+      "title": "Comportamento scorretto durante il servizio",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.85 c.4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. c; art. 23 c. 3 maleducato scortese insulti comportamento aggressivo litigio con cliente"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "ordiniagenti",
+      "type": "NCC",
+      "code": "G21",
+      "title": "Inosservanza di disposizioni impartite dagli agenti",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.85 c.4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. d; art. 23 c. 3 non obbedisce disposizioni agenti ordine polizia indicazioni"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "pulizia",
+      "type": "NCC",
+      "code": "G25",
+      "title": "Pulizia ed efficienza del veicolo",
+      "group": "Documenti",
+      "search": "CdS art.85 c.4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. h; art. 23 c. 3 auto sporca sporco pulizia igiene sedili condizioni veicolo efficienza"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "strumentazione",
+      "type": "NCC",
+      "code": "G27",
+      "title": "Contachilometri NCC inefficiente",
+      "group": "Tassametro",
+      "search": "CdS art.85 c.4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. l; art. 23 c. 3 tassametro guasto rotto non funziona contachilometri guasto display bloccato"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "ricevuta",
+      "type": "NCC",
+      "code": "G28",
+      "title": "Documento della corsa non rilasciato su richiesta",
+      "group": "Tariffe e ricevuta",
+      "search": "CdS art.85 c.4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. n; art. 23 c. 3 scontrino ricevuta attestazione corsa non rilascia documento fiscale richiesta cliente modello non autorizzato compilazione incompleta tariffa fissa predeterminata"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "chiarimenti",
+      "type": "NCC",
+      "code": "G30",
+      "title": "Chiarimenti sul prezzo non forniti",
+      "group": "Tariffe e ricevuta",
+      "search": "CdS art.85 c.4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. q; art. 23 c. 3 non spiega prezzo non chiarisce importo spiegazione tariffa richiesta"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "abbigliamento",
+      "type": "NCC",
+      "code": "G31",
+      "title": "Abbigliamento non conforme al servizio",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.85 c.4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. r; art. 23 c. 3 vestiti abiti abbigliamento pantaloncini canottiera ciabatte decoro"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "comunicazioneritiri",
+      "type": "NCC",
+      "code": "G32",
+      "title": "Sospensione patente o ritiro documento non comunicati",
+      "group": "Documenti",
+      "search": "CdS art. 85 c. 4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. s; art. 23 c. 3 ritiro patente sospesa carta circolazione non comunicato"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "oggettismarriti",
+      "type": "NCC",
+      "code": "G35",
+      "title": "Oggetti dimenticati non restituiti o depositati",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.85 c.4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 1 let. j; art. 23 c. 3 portafoglio telefono cellulare borsa dimenticato oggetto perso smarrito non restituisce deposito oggetti rinvenuti"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "estranei",
+      "type": "NCC",
+      "code": "G37",
+      "title": "Trasporto di persone estranee alla richiesta",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.85 c.4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 2 let. b; art. 23 c. 3 altro passeggero estraneo corsa condivisa non richiesta"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "animalipropri",
+      "type": "NCC",
+      "code": "G38",
+      "title": "Animali del conducente in vettura",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.85 c.4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 2 let. c; art. 23 c. 3 cane gatto animale tassista conducente"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "interruzione",
+      "type": "NCC",
+      "code": "G39",
+      "title": "Interruzione ingiustificata della corsa",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.85 c.4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 2 let. d; art. 23 c. 3 interrompe viaggio fa scendere cliente abbandona corsa"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "bagagli",
+      "type": "NCC",
+      "code": "G40",
+      "title": "Rifiuto di bagagli entro la capienza",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.85 c.4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 2 let. f; art. 23 c. 3 valigia valigie bagaglio trolley borsa rifiuta caricare bagagli"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "accessibilita",
+      "type": "NCC",
+      "code": "G41",
+      "title": "Rifiuto di ausili per la mobilità o cane guida",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.85 c.4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 2 let. g; art. 23 c. 3 disabile disabilita carrozzina sedia a rotelle stampelle deambulatore cane guida non vedente rifiuta trasporto"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "schiamazzi",
+      "type": "NCC",
+      "code": "G42",
+      "title": "Schiamazzi o consumo di cibo al posteggio",
+      "group": "Prelievo e posteggio",
+      "search": "CdS art.85 c.4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 2 let. i; art. 23 c. 3 urla rumore mangia cibo pranzo posteggio schiamazzi"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "nonaut",
+      "type": "NCC",
+      "code": "G44",
+      "title": "Conduzione consentita a persona non autorizzata",
+      "group": "Chi guida",
+      "search": "CdS art. 85 c. 4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 6; art. 23 c. 2 let. k e c. 3; art. 29 c. 2 let. c e c. 4 guida altro conducente amico sostituto collaboratore non autorizzato prestanome"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "fumo",
+      "type": "NCC",
+      "code": "G45",
+      "title": "Fumo durante la corsa",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.85 c.4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 2 let. j; art. 23 c. 3 fuma sigaretta sigarette fumo tassista conducente durante corsa"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "posref",
+      "type": "NCC",
+      "code": "G53",
+      "title": "Rifiuto del pagamento elettronico",
+      "group": "Corsa e pagamento",
+      "search": "D.L.179/2012 art.15 cc.4 e4-bis; L.689/1981 (art.16 escluso) non accetta bancomat carta di credito carta di debito contactless carte pagamento elettronico vuole contanti solo cash pos spento pos rotto rifiuta pagare col cellulare"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "norole",
+      "type": "NCC",
+      "code": "G54",
+      "title": "Esercizio senza iscrizione al ruolo conducenti",
+      "group": "Chi guida",
+      "search": "L.21/1992 art.6; L.R.10/2024 art.17 cc.3,5 e6, art.19 cc.3 e5, art.21 cc.1 e2; L.689/1981 art.16 iscrizione ruolo camera commercio cciaa albo conducenti non iscritto"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "transferhotel",
+      "type": "NCC",
+      "code": "I06",
+      "title": "Trasferimento accessorio per ospiti di struttura ricettiva",
+      "group": "Servizio NCC",
+      "search": "CdS art. 85 c. 4 (se NCC senza titolo); L. 21/1992 art. 3; art. 8; L.R. 10/2024 art. 13-bis, introdotto da L.R. 7/2026 navetta albergo hotel bed breakfast bnb ospiti struttura ricettiva transfer"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "inizio60",
+      "type": "NCC",
+      "code": "R05",
+      "title": "Servizio non iniziato nel termine di sessanta giorni",
+      "group": "Licenza / autorizzazione",
+      "search": "CdS art. 85 c. 4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 15 c. 1 e c. 2; art. 32 licenza nuova inizio attivita sessanta giorni due mesi 60"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "nuovoveicolo10",
+      "type": "NCC",
+      "code": "R06",
+      "title": "Vettura NCC sostitutiva: termine di avvio da verificare",
+      "group": "Licenza / autorizzazione",
+      "search": "CdS art. 85 c. 4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 15 c. 4 cambio macchina auto sostituita dieci giorni 10 nuova vettura"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "bagagliaioidoneo",
+      "type": "NCC",
+      "code": "R09",
+      "title": "Bagagliaio non idoneo alle dotazioni richieste",
+      "group": "Veicolo e insegne",
+      "search": "CdS art.85 c.4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 17 c. 1 let. f; art. 17 c. 2 bagagliaio vano bagagli portabagagli dotazioni"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "postiomologati",
+      "type": "NCC",
+      "code": "R10",
+      "title": "Numero di posti omologati non conforme al regolamento",
+      "group": "Veicolo e insegne",
+      "search": "CdS art.85 c.4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 17 c. 1 let. g; art. 17 c. 2 sedili numero posti capienza omologazione veicolo"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "pubblicitaveicolo",
+      "type": "NCC",
+      "code": "R12",
+      "title": "Pubblicità sul veicolo senza autorizzazione comunale",
+      "group": "Veicolo e insegne",
+      "search": "CdS art.85 c.4-ter; art.23 c.11 (alternativa tecnica); Regolamento comunale (delibera C.C. n. 80/2005), art.17 c.1 let. j e c.2; D.P.R.495/1992 art.57 c.2 let. b e c.5; L.689/1981 art.9 reclame pubblicita adesivo sponsor cartellone auto senza permesso"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "sospensionenoncomunicata",
+      "type": "NCC",
+      "code": "R22",
+      "title": "Sospensione del servizio non comunicata entro cinque giorni",
+      "group": "Licenza / autorizzazione",
+      "search": "CdS art. 85 c. 4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 4 fermo servizio sospeso non comunicato cinque giorni"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "domiciliononcomunicato",
+      "type": "NCC",
+      "code": "R23",
+      "title": "Cambio di domicilio non comunicato entro cinque giorni",
+      "group": "Licenza / autorizzazione",
+      "search": "CdS art. 85 c. 4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 4 cambio indirizzo domicilio non comunicato trasferito casa"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "regolegestorearea",
+      "type": "NCC",
+      "code": "R24",
+      "title": "Regole del gestore di area ferroviaria portuale o aeroportuale violate",
+      "group": "Prelievo e posteggio",
+      "search": "CdS art. 85 c. 4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 5; art. 29 c. 6 aeroporto stazione porto gestore regole area"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "supplementoausili",
+      "type": "NCC",
+      "code": "R25",
+      "title": "Supplemento richiesto per ausili di mobilità o cane guida",
+      "group": "Corsa e pagamento",
+      "search": "CdS art.85 c.4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c. 2 let. g; art. 23 c. 3 disabile carrozzina cane guida supplemento sovrapprezzo ausili paga di piu maggiorazione"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "prezzocorsainterrotta",
+      "type": "NCC",
+      "code": "R27",
+      "title": "Importo o supplementi indebiti dopo interruzione per avaria",
+      "group": "Tariffe e ricevuta",
+      "search": "CdS art.85 c.4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 24 corsa interrotta guasto auto vuole intero importo supplementi viaggio incompleto"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "perditarequisiti",
+      "type": "NCC",
+      "code": "R30",
+      "title": "Requisiti del titolare non più presenti",
+      "group": "Licenza / autorizzazione",
+      "search": "CdS art. 85 c. 4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 5 c. 3; art. 30; art. 31 c. 1 let. a requisiti titolare residenza sede ruolo incompatibilita perdita"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "abusivoncc",
+      "type": "NCC",
+      "code": "I02",
+      "title": "NCC senza autorizzazione o veicolo non destinato all’uso",
+      "group": "Licenza / autorizzazione",
+      "search": "CdS art.85 c.4; L.21/1992 art.8 ncc abusivo noleggio senza autorizzazione titolo revocato sospeso veicolo uso privato"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "rimessa",
+      "type": "NCC",
+      "code": "I04",
+      "title": "Rimessa NCC non effettiva",
+      "group": "Servizio NCC",
+      "search": "CdS art. 85 c. 4-bis (se servizio in violazione degli artt. 3 e 11); L. 21/1992 art. 3; art. 11; L.R. 10/2024 art. 4 c. 3 garage rimessa fittizia inesistente deposito ncc sede"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "contrassegnoncc",
+      "type": "NCC",
+      "code": "I05",
+      "title": "Contrassegno regionale NCC",
+      "group": "Documenti",
+      "search": "CdS art. 85 c. 4-ter; L.R. 10/2024 art. 19-bis introdotto dalla L.R. 7/2026 adesivo ncc contrassegno regionale vetrofania campania"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "dipendentencc",
+      "type": "NCC",
+      "code": "R04",
+      "title": "Dipendente NCC non segnalato o documentazione omessa",
+      "group": "Chi guida",
+      "search": "CdS art. 85 c. 4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 6 c. 5; art. 29 c. 2 let. a autista dipendente ncc contratto lavoro assunzione comunicazione personale"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "nccsegni",
+      "type": "NCC",
+      "code": "R32",
+      "title": "Contrassegni nazionali NCC o targa posteriore mancanti",
+      "group": "Servizio NCC",
+      "search": "CdS art.85 c.4-ter; L.21/1992 art.12 c.5; Regolamento comunale (delibera C.C. n. 80/2005), art. 17 c. 2 let. b scritta ncc targhetta targa posteriore stemma comunale lunotto parabrezza contrassegni nazionali"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "nccpubblico-fascia-1",
+      "type": "NCC",
+      "code": "R33-01",
+      "title": "NCC in attesa di clienti su area pubblica o stallo taxi – prima violazione",
+      "group": "Servizio NCC",
+      "search": "CdS art.85 c.4-bis let. a; L.21/1992 artt.3 e11; Regolamento comunale (delibera C.C. n. 80/2005), art.4 cc.8 e10 ncc aspetta clienti posteggio taxi stallo taxi sosta pubblica piazza procaccia traffico"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "nccpubblico-fascia-2",
+      "type": "NCC",
+      "code": "R33-02",
+      "title": "NCC in attesa di clienti su area pubblica o stallo taxi – seconda violazione",
+      "group": "Servizio NCC",
+      "search": "CdS art.85 c.4-bis let. b; L.21/1992 artt.3 e11; Regolamento comunale (delibera C.C. n. 80/2005), art.4 cc.8 e10 ncc aspetta clienti posteggio taxi stallo taxi sosta pubblica piazza procaccia traffico"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "nccpubblico-fascia-3",
+      "type": "NCC",
+      "code": "R33-03",
+      "title": "NCC in attesa di clienti su area pubblica o stallo taxi – terza violazione",
+      "group": "Servizio NCC",
+      "search": "CdS art.85 c.4-bis let. c; L.21/1992 artt.3 e11; Regolamento comunale (delibera C.C. n. 80/2005), art.4 cc.8 e10 ncc aspetta clienti posteggio taxi stallo taxi sosta pubblica piazza procaccia traffico"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "nccpubblico-fascia-4",
+      "type": "NCC",
+      "code": "R33-04",
+      "title": "NCC in attesa di clienti su area pubblica o stallo taxi – quarta o successiva violazione",
+      "group": "Servizio NCC",
+      "search": "CdS art.85 c.4-bis let. d; L.21/1992 artt.3 e11; Regolamento comunale (delibera C.C. n. 80/2005), art.4 cc.8 e10 ncc aspetta clienti posteggio taxi stallo taxi sosta pubblica piazza procaccia traffico"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "nccterminicontratto",
+      "type": "NCC",
+      "code": "R34",
+      "title": "NCC con termini della prestazione non rispettati",
+      "group": "Servizio NCC",
+      "search": "CdS art.85 c.4-ter; Regolamento comunale (delibera C.C. n. 80/2005), art. 23 c.3 ncc prenotazione contratto orari accordo viaggio servizio difforme"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "nccbusprima",
+      "type": "NCC",
+      "code": "N01",
+      "title": "Autobus NCC con autorizzazione sospesa o revocata — prima violazione",
+      "group": "Servizio NCC",
+      "search": "CdS art.85 c.4; L.218/2003 art.5 pullman autobus bus noleggio autorizzazione revocata sospesa"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "nccbusreiterata",
+      "type": "NCC",
+      "code": "N02",
+      "title": "Autobus NCC con autorizzazione sospesa o revocata — reiterazione nel triennio",
+      "group": "Servizio NCC",
+      "search": "CdS art.85 c.4; L.218/2003 art.5 pullman autobus seconda infrazione recidiva reiterazione triennio"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "nccreiterata",
+      "type": "NCC",
+      "code": "N03",
+      "title": "NCC senza titolo — seconda violazione nel triennio",
+      "group": "Servizio NCC",
+      "search": "CdS art.85 c.4; L.21/1992 art.8 ncc abusivo seconda volta recidiva tre anni"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "nccbusaltro",
+      "type": "NCC",
+      "code": "N12",
+      "title": "Autobus di altro uso impiegato in NCC senza titolo",
+      "group": "Servizio NCC",
+      "search": "CdS art.85 c.4; L.218/2003 art.5"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "nccfascia1",
+      "type": "NCC",
+      "code": "N04",
+      "title": "NCC: modalità del servizio — prima violazione",
+      "group": "Servizio NCC",
+      "search": "CdS art.85 c.4-bis let. a; L.21/1992 artt.3 e11"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "nccfascia2",
+      "type": "NCC",
+      "code": "N05",
+      "title": "NCC: modalità del servizio — seconda nel quinquennio",
+      "group": "Servizio NCC",
+      "search": "CdS art.85 c.4-bis let. b; L.21/1992 artt.3 e11"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "nccfascia3",
+      "type": "NCC",
+      "code": "N06",
+      "title": "NCC: modalità del servizio — terza nel quinquennio",
+      "group": "Servizio NCC",
+      "search": "CdS art.85 c.4-bis let. c; L.21/1992 artt.3 e11"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "nccfascia4",
+      "type": "NCC",
+      "code": "N07",
+      "title": "NCC: modalità del servizio — successive alla terza",
+      "group": "Servizio NCC",
+      "search": "CdS art.85 c.4-bis let. d; L.21/1992 artt.3 e11"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "nccaltre",
+      "type": "NCC",
+      "code": "N08",
+      "title": "NCC: altre condizioni dell’autorizzazione",
+      "group": "Servizio NCC",
+      "search": "CdS art.85 c.4-ter; condizione dell’autorizzazione da identificare"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "nccbuscopia",
+      "type": "NCC",
+      "code": "N09",
+      "title": "Autobus NCC: copia conforme dell’autorizzazione assente a bordo",
+      "group": "Servizio NCC",
+      "search": "CdS art.180 cc.3 e7; L.218/2003 art.5 c.5; L.R.10/2024 artt.23 e37 c.4 autobus copia conforme autorizzazione documento non a bordo"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "nccbusemployment",
+      "type": "NCC",
+      "code": "N10",
+      "title": "Autobus NCC: documentazione del rapporto del conducente",
+      "group": "Servizio NCC",
+      "search": "CdS art.180 c.7 (mera dimenticanza); L.218/2003 art.6 cc.2 e3; L.R.10/2024 art.27 cc.3 e4; L.689/1981 art.16 autobus pullman contratto lavoro dipendente dichiarazione datore libro matricola"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "equinabenessere",
+      "type": "Trazione animale",
+      "code": "R39",
+      "title": "Trazione equina con condizioni incompatibili con il benessere",
+      "group": "Trazione animale",
+      "search": "CdS art. 70, comma 4, secondo periodo; Regolamento comunale (delibera C.C. n. 80/2005), artt. 34–35 e 39 carrozza cavallo stanco maltrattamento benessere animale"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "equinarazza",
+      "type": "Trazione animale",
+      "code": "R40",
+      "title": "Trazione equina — riscontro dell’idoneità del cavallo",
+      "group": "Trazione animale",
+      "search": "CdS art. 70, comma 4, secondo periodo; Regolamento comunale (delibera C.C. n. 80/2005), art. 36, comma 1; art. 36, comma 2 (eccezione) carrozza cavallo razza certificazione idoneita"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "equinaabilitazione",
+      "type": "Trazione animale",
+      "code": "R41",
+      "title": "Trazione equina senza abilitazione annuale o identificazione",
+      "group": "Trazione animale",
+      "search": "CdS art. 70, comma 4, secondo periodo; Regolamento comunale (delibera C.C. n. 80/2005), art. 37, commi 1–4; art. 39 carrozza cavallo certificato annuale identificazione abilitazione"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "equinavettura",
+      "type": "Trazione animale",
+      "code": "R42",
+      "title": "Vettura a trazione equina con allestimento difforme",
+      "group": "Trazione animale",
+      "search": "CdS art. 70, comma 4, secondo periodo; Regolamento comunale (delibera C.C. n. 80/2005), art. 38, comma 1 carrozza vettura cavallo allestimento"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "equinacaldo",
+      "type": "Trazione animale",
+      "code": "R43",
+      "title": "Trazione equina con caldo: stagione, ore 12–16 e condizioni alternative",
+      "group": "Trazione animale",
+      "search": "D.Lgs.267/2000 art.7-bis, commi 1 e 1-bis; L.689/1981 artt.9,16–18; ORDSI/2025/0000571 del 29 maggio 2025, dispositivo pp.3–4; ORDSI/2024/0000443 del 10 giugno 2024, dispositivo pp.3–4 (solo fatti 2024) caldo calore ondate temperatura 30 gradi cavalli cavallo equidi equini carrozze carrozzelle bollettino Napoli rischio 2 3 12 16 giugno settembre 443 571"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "equinaoregiornaliere",
+      "type": "Trazione animale",
+      "code": "R44",
+      "title": "Equino impiegato oltre sei ore giornaliere",
+      "group": "Trazione animale",
+      "search": "D.Lgs.267/2000 artt.7 e7-bis, commi1 e1-bis (regime generale da qualificare); L.689/1981 artt.3,6,9,16–18; O.S. n.835 del17/06/2014 (prescrizione confermata dall’autore; integrale e sanzione specifica non acquisiti) cavallo cavalli equino equini impiego lavoro trazione sei 6 ore giornaliere giornata durata pausa 835 2014"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "equinacapienzacarrozza",
+      "type": "Trazione animale",
+      "code": "R45",
+      "title": "Carrozza con passeggeri oltre la capienza autorizzata",
+      "group": "Trazione animale",
+      "search": "D.Lgs.267/2000 artt.7 e7-bis, commi1 e1-bis (regime generale da qualificare); L.689/1981 artt.3,6,9,16–18; O.S. n.835 del17/06/2014 (prescrizione confermata dall’autore; integrale e sanzione specifica non acquisiti) carrozza carrozze carrozzella carrozzelle capienza autorizzata passeggeri posti sovrannumero sovraccarico 835 2014"
+    },
+    {
+      "kind": "taxi-scheda",
+      "id": "equinascarpeprotettive",
+      "type": "Trazione animale",
+      "code": "R46",
+      "title": "Equino impiegato senza scarpe protettive",
+      "group": "Trazione animale",
+      "search": "D.Lgs.267/2000 artt.7 e7-bis, commi1 e1-bis (regime generale da qualificare); L.689/1981 artt.3,6,9,16–18; O.S. n.835 del17/06/2014 (prescrizione confermata dall’autore; integrale e sanzione specifica non acquisiti) cavallo cavalli equino equini scarpe protettive protezioni zoccoli ferratura trazione 835 2014"
+    }
+  ]
+}

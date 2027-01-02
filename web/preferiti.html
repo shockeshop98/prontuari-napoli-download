@@ -4,6 +4,18 @@
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icona.svg" type="image/svg+xml">
 </head><body class="fav-page">
 <header><a href="index.html#hub">‹ Prontuari Napoli</a></header>
-<main><div class="ui-fav-intro"><h1>Preferiti</h1><p>Schede e sezioni salvate su questo dispositivo.</p></div>
+<main><div class="ui-fav-intro"><h1>Preferiti</h1><p>Le singole sanzioni che vuoi ritrovare rapidamente.</p></div>
+<button id="ui-pick-open" class="ui-pick-primary" type="button">Seleziona sanzioni</button>
+<section id="ui-picker" class="ui-picker" hidden aria-labelledby="ui-pick-title">
+ <h2 id="ui-pick-title">Scegli le sanzioni</h2>
+ <p>Spunta le schede che vuoi conservare nei Preferiti.</p>
+ <label for="ui-pick-filter">Prontuario</label>
+ <select id="ui-pick-filter"><option value="">Tutti i prontuari</option><option>Strutture ricettive</option><option>Taxi</option><option>NCC</option><option>Trazione animale</option></select>
+ <label for="ui-pick-query">Cerca per nome, codice o parola</label>
+ <input id="ui-pick-query" type="search" placeholder="Es. CIN, B&B, corsa, G01" autocomplete="off">
+ <div class="ui-pick-tools"><span id="ui-pick-count" role="status"></span><button id="ui-pick-all" type="button">Spunta risultati</button><button id="ui-pick-none" type="button">Togli spunte</button></div>
+ <div id="ui-pick-results" class="ui-pick-results"></div>
+ <div class="ui-pick-actions"><button id="ui-pick-cancel" type="button">Annulla</button><button id="ui-pick-save" class="ui-pick-primary" type="button">Salva preferiti</button></div>
+</section>
 <div id="ui-fav-list" aria-live="polite"></div></main>
 <script src="prontuari-ui.js"></script></body></html>
