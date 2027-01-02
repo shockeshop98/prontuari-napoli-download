@@ -1,4 +1,4 @@
-const CACHE='ricettivita-napoli-v130';
+const CACHE='ricettivita-napoli-v131';
 const SHELL=["./","./index.html","./allegati/Prontuario_Ricettivita_Napoli_Normativa.pdf","./ricettivita-verbali.js","./ricettivita-verbali.css","./prontuari-ui.js","./prontuari-ui.css","./preferiti.html","./preferiti-catalogo.json","./apk-version.js"];
 // Activate an update only after the entire version is stored; retain the previous cache if installation fails.
 self.addEventListener('install',e=>e.waitUntil((async()=>{

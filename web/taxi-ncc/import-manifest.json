@@ -56,12 +56,12 @@
     "version.json": "2e0ba3aa030ab8e4e92d66357492fea0c41e567e1527d84667468a1681ef2a5d",
     "sw.js": "20ff966d91e03aacfe8e255dc3e6558af67e8f44b5b876587f1855c92796b5dd"
   },
-  "integrated_index_sha256": "3acfc7ab55af928a98eb50608793cf90ec21e394e1213f2ef1d3a10d81cee6a9",
-  "integrated_sw_sha256": "ffb321e9a9e55dc76e80fa0a61609148897d886d817ec8f3a4d22049e74daf54",
-  "local_presentation_revision": "1.1.19",
-  "integrated_version_sha256": "095e0b8e6f375c43c69bf892401435a57865b7e47a5b176d2f9650cdc02e291c",
+  "integrated_index_sha256": "dbe5570f2786a0cb99cb6dfa41ca7444bc1e9eb880fae7a85395a9ca86954bae",
+  "integrated_sw_sha256": "5b4a2613585d47a01171c7b2646a65c72cccd51b03fc4360d3a8b59803beeda1",
+  "local_presentation_revision": "1.1.21",
+  "integrated_version_sha256": "16114498f1028ee6bbe78059133b04b3f2ee6c6181a37ab33ab81b53c97de285",
   "local_additions": {
-    "scripts/atti-automatici.js": "5995020388472eb66b55ba8c2314d227c87731bc058059251ada09de3a232a10",
+    "scripts/atti-automatici.js": "ebf5ca4ce3a82aa2935da917d354eeab94e2a32df4d80dcc25bb7041c58ccc49",
     "scripts/prontuari-ui.js": "489a01310746b579488226e6a54420aecd71463fe717fa7277981fef0f83ab91",
     "scripts/prontuari-ui.css": "fb50594c97cb6566b426408066d382f40707c825f817b01ff5989e7349cfe8f6"
   }

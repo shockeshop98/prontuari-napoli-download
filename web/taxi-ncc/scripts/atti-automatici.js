@@ -27,6 +27,14 @@
       return a;
     })};
   };
+  // L’invio del verbale con il titolo è già indicato: non ripetere la stessa chiusura.
+  // Gli invii ad altri uffici, in particolare all’UMC, restano distinti.
+  const titleWithCopy = /(?:La licenza|L[’']autorizzazione(?: NCC)?)\s+(?:è ritirata|viene ritirata)(?: in esecuzione del provvedimento \[…\])?\s+e sarà (?:trasmessa|inviata)\s+(?:all[’']Ufficio Corso Pubblico|al Corso Pubblico)\s+con copia del (?:presente )?verbale\./iu;
+  const repeatedClose = /\s+Copia del (?:presente )?verbale (?:sarà|verrà) (?:inviata|trasmessa) (?:all[’']Ufficio Corso Pubblico|al Corso Pubblico)\.\s*$/iu;
+  function withoutDuplicateCorso(text) {
+    return typeof text === 'string' && titleWithCopy.test(text) ? text.replace(repeatedClose, '') : text;
+  }
+  w.prontuarioSenzaInvioDuplicato = withoutDuplicateCorso;
   function automatic(item, type, section) {
     if (section.hasAttribute('data-revision-code')) {
       const base = w.prontuarioRevisionFormula(item, []);
@@ -69,9 +77,11 @@
     section.querySelectorAll('p.muted, .staticOperationalUse').forEach(n => {
       if (/attestazioni selezionate|Usare solo la voce pertinente|Compilare lo stato degli adempimenti/i.test(n.textContent)) n.remove();
     });
-    const text = automatic(item, roadType, section);
+    const generated = automatic(item, roadType, section);
     const part = section.querySelector('.staticFormulaPart');
-    if (text !== null && part) {
+    const raw = generated === null ? part?.textContent : generated;
+    const text = withoutDuplicateCorso(raw);
+    if (part && (generated !== null || text !== raw)) {
       part.textContent = text;
       part.dataset.copyText = text;
     }

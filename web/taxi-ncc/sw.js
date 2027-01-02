@@ -1,5 +1,5 @@
 // Keep this identifier equal to BUILD_ID in index.html and build_id in version.json.
-const BUILD_ID = 'e4ea89a54beefdbe82a15b1e955a4c3d39c4d92db1cc9cf8eec7cdb6b36d5d0c';
+const BUILD_ID = 'f63eb70a96667423ded226a28e3fac7ff234c018092f07170ad3af40d2f6475f';
 const CORE_CACHE = `prontuario-core-${BUILD_ID}-napoli129`;
 const DOC_CACHE = `prontuario-docs-${BUILD_ID}-napoli129`;
 const PREFIX = 'prontuario-';
