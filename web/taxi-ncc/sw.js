@@ -1,7 +1,7 @@
 // Keep this identifier equal to BUILD_ID in index.html and build_id in version.json.
-const BUILD_ID = '02691638be9becd4211faf84d8e2eac307e6dc6798114b576d750d80e7d29cad';
-const CORE_CACHE = `prontuario-core-${BUILD_ID}-napoli128`;
-const DOC_CACHE = `prontuario-docs-${BUILD_ID}-napoli128`;
+const BUILD_ID = '5ef264cee8e5d7ce7a2f62458a2b6e0d63cc9ca0f6efad46d0406b797e537d8b';
+const CORE_CACHE = `prontuario-core-${BUILD_ID}-napoli129`;
+const DOC_CACHE = `prontuario-docs-${BUILD_ID}-napoli129`;
 const PREFIX = 'prontuario-';
 const ROOT = new URL('./', self.location.href);
 const CORE = ['index.html', 'manifest.webmanifest', 'assets/polizia-locale-napoli.png', 'assets/polizia.png', 'assets/logo-polizia-turistica.png', 'assets/logo-csa-nuovo.jpeg', 'assets/icon-192.png', 'assets/icon-512.png', 'assets/icon-maskable-192.png', 'assets/icon-maskable-512.png', 'assets/apple-touch-icon.png', 'assets/favicon.ico', 'assets/favicon-16.png', 'assets/favicon-32.png', 'assets/favicon-48.png', 'assets/static-demo.css', 'scripts/static-demos.js', 'scripts/static-field-suggestions.js', 'scripts/operative-rules.js', 'scripts/static-demo-ui.js', 'scripts/taxi-collettivo.js', 'scripts/static-catalog.js', 'scripts/static-catalog-ui.js', 'scripts/revision-g01-g43.js', 'scripts/revision-seconda-parte.js', 'scripts/revision-pausa-caldo.js', 'scripts/revision-equini-835.js', 'scripts/revision-terza.js', 'scripts/revision-ncc-prima.js', 'scripts/revision-ultime.js', 'scripts/atti-automatici.js', 'scripts/prontuari-ui.js', 'scripts/prontuari-ui.css'];
