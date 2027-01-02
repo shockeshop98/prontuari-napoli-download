@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="theme-color" content="#142d42">
+<meta name="prontuario-release" content="133">
+<title>Trova telaio · Prontuari Napoli</title>
+<link rel="icon" href="telaio.svg" type="image/svg+xml">
+<link rel="stylesheet" href="telaio.css">
+<script defer src="telaio-data.js"></script>
+<script defer src="telaio.js"></script>
+</head>
+<body>
+<header class="mast"><div class="wrap mast-inner">
+ <a href="index.html#hub" class="brand"><img src="telaio.svg" alt="" width="44" height="44"><span><small>PRONTUARI NAPOLI</small><strong>Trova telaio</strong></span></a>
+ <a href="index.html#info" class="version" aria-label="Informazioni su Prontuari Napoli">v1.1.23</a>
+</div></header>
+<main class="wrap">
+ <a class="back" href="index.html#hub">‹ Tutti i prontuari</a>
+ <section class="hero"><span class="eyebrow">IDENTIFICAZIONE VEICOLI</span><h1>Trova il numero di telaio</h1><p>Scegli il veicolo per consultare la posizione della punzonatura e la fonte.</p></section>
+ <section class="panel" aria-labelledby="sel-title">
+  <div class="heading"><div><span class="eyebrow dark">RICERCA GUIDATA</span><h2 id="sel-title">Seleziona il veicolo</h2></div><button type="button" class="reset" id="reset">Azzera</button></div>
+  <div class="fields">
+   <label>1 · Tipologia<select id="tipo"><option value="">Scegli tipologia</option></select></label>
+   <label>2 · Marca<select id="marca" disabled><option value="">Scegli marca</option></select></label>
+   <label>3 · Modello<select id="modello" disabled><option value="">Scegli modello</option></select></label>
+   <label>4 · Anno del veicolo<select id="anno" disabled><option value="">Scegli anno</option></select></label>
+  </div>
+  <p class="hint">L’anno di immatricolazione può differire dall’anno modello o dall’edizione del manuale.</p>
+ </section>
+ <section id="risultato" class="panel result" aria-live="polite" hidden></section>
+ <section class="panel compact" id="fonti">
+  <span class="eyebrow dark">FONTI E COPERTURA</span><h2>Come leggere il risultato</h2>
+  <p>Le posizioni provengono dai manuali dei costruttori indicati nelle schede. L’anno del manuale non prova da solo la posizione su ogni allestimento.</p>
+  <p>Se l’anno non è documentato, consulta il manuale del veicolo o la fonte più vicina senza considerarla una conferma.</p>
+  <p id="coverage" class="hint"></p>
+ </section>
+ <noscript><p class="panel">Attiva JavaScript per utilizzare la ricerca guidata.</p></noscript>
+</main>
+<nav class="bottom" aria-label="Navigazione"><div class="nav-inner">
+ <a href="index.html#hub"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Prontuari</span></a>
+ <a href="telaio.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><span>Trova telaio</span></a>
+ <a href="#fonti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c4-1 6 0 8 3 2-3 4-4 8-3v14c-4-1-6 0-8 2-2-2-4-3-8-2zM12 8v13"/></svg><span>Fonti</span></a>
+</div></nav>
+</body></html>
