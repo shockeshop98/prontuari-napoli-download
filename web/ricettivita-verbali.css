@@ -91,3 +91,68 @@
  .core-case .rv-money tbody td.rv-primary-amount{grid-column:1/-1;order:-1;background:#dcefeb;color:#105b61;font-size:1.55rem;font-weight:750}
  .core-case .rv-money tbody td.rv-primary-amount:before{color:#105b61}
 }
+
+/* Schede ricettive: stessa gerarchia e superfici delle schede Taxi/NCC. */
+.rv-case-hero{
+ color:#fff!important;background:linear-gradient(115deg,#142d42 8%,#174a53 100%)!important;
+ border:1px solid #234a59!important;border-radius:13px!important;
+ padding:15px 18px!important;margin:0 0 10px!important;box-shadow:none!important;
+}
+.rv-case-hero .page-title{color:#fff!important;font-size:clamp(20px,3.2vw,27px)!important;line-height:1.23;margin:7px 0 9px!important;letter-spacing:-.025em}
+.rv-case-hero .case-code{background:#d4b377!important;color:#142d42!important;border:0!important;font-weight:800}
+.rv-case-hero .case-type{background:#ffffff17!important;color:#edf7f7!important;border:1px solid #ffffff32!important}
+.rv-case-hero .ui-fav-row{display:flex;justify-content:flex-end;margin:.45rem 0 0}
+.rv-case-hero .ui-fav-toggle{border:1px solid #ffffff43!important;background:#ffffff12!important;color:#fff!important;box-shadow:none!important;border-radius:10px;min-height:44px}
+.rv-case-hero .ui-fav-toggle.is-saved{border-color:#d4b377!important;color:#ffe4a8!important}
+.core-case.rv-taxi-layout{
+ display:flex;flex-direction:column;gap:9px;padding:0!important;background:transparent!important;
+ border:0!important;border-radius:0!important;box-shadow:none!important;min-width:0;
+}
+.core-case.rv-taxi-layout > .rv-block{
+ margin:0!important;padding:14px 16px!important;background:#fff;border:1px solid #d7e3e7;
+ border-radius:12px;box-shadow:none;min-width:0;overflow-wrap:anywhere;
+}
+.core-case.rv-taxi-layout > .rv-block h3{
+ display:flex;align-items:center;gap:9px;color:#142d42;font-size:16px;font-weight:750;
+ line-height:1.3;letter-spacing:-.012em;margin:0 0 8px;
+}
+.core-case.rv-taxi-layout > .rv-block h3::before{
+ content:"";flex:0 0 4px;align-self:stretch;min-height:19px;border-radius:4px;background:#126b73;
+}
+.core-case.rv-taxi-layout > .rv-normative{background:#f1f5f7;border-left:4px solid #31566a}
+.core-case.rv-taxi-layout > .rv-amounts{background:#f4faf8;border-left:4px solid #126b73}
+.core-case.rv-taxi-layout > .rv-editor{background:#fff;border-left:4px solid #126b73}
+.core-case.rv-taxi-layout > .rv-accessory{border-left:4px solid #56758a}
+.core-case.rv-taxi-layout > .rv-extra:not(.rv-accessory){border-left:4px solid #56758a}
+.core-case.rv-taxi-layout > .rv-extra:last-child{background:#f1f5f7;border-left:4px solid #718997}
+.core-case.rv-taxi-layout .rv-normative dl{gap:.4rem}
+.core-case.rv-taxi-layout .rv-normative dl>div{padding:.35rem 0;background:transparent;grid-template-columns: minmax(110px,22%) 1fr;border-radius:0;gap:.45rem}
+.core-case.rv-taxi-layout .rv-normative dt{color:#31566a;font-size:.88rem}
+.core-case.rv-taxi-layout .rv-normative dd{line-height:1.45}
+.core-case.rv-taxi-layout .rv-amount-table,.core-case.rv-taxi-layout .rv-accessory-table{
+ width:100%;border:1px solid #d1e0e3;border-spacing:0;border-radius:10px;overflow:hidden;background:#fff;
+}
+.core-case.rv-taxi-layout .rv-amount-table caption{font-size:13px;color:#526772;text-align:left;margin-bottom:.4rem}
+.core-case.rv-taxi-layout .rv-amount-table thead th{background:#17384b;color:#fff;font-size:13px;font-weight:650}
+.core-case.rv-taxi-layout .rv-amount-table tbody td{font-variant-numeric:tabular-nums;color:#142d42}
+.core-case.rv-taxi-layout .rv-amount-table .rv-primary-amount{background:#dcefeb;color:#105b61;font-weight:760}
+.core-case.rv-taxi-layout .rv-accessory-table th,.core-case.rv-taxi-layout .rv-accessory-table td{padding:.55rem .65rem;text-align:left;vertical-align:top;line-height:1.45;font-size:14px}
+.core-case.rv-taxi-layout .rv-accessory-table th{width:26%;background:#edf3f5;color:#244553;font-weight:650}
+.core-case.rv-taxi-layout .rv-text{background:#f4f7f8;border:1px solid #e0e9eb;border-radius:9px;min-height:0;margin:.5rem 0 0;padding:.75rem .85rem;line-height:1.55}
+.core-case.rv-taxi-layout .rv-select{min-height:44px;font-size:16px;background:#fff;margin:.35rem 0 .45rem}
+.core-case.rv-taxi-layout > .case-more{border:1px solid #d7e3e7;border-radius:12px;background:#fff;padding:10px 14px}
+@media(max-width:600px){
+ .rv-case-hero{padding:13px 12px!important;border-radius:13px!important}
+ .core-case.rv-taxi-layout{gap:8px}
+ .core-case.rv-taxi-layout > .rv-block{padding:12px 10px!important;border-radius:12px}
+ .core-case.rv-taxi-layout .rv-normative dl>div{grid-template-columns:1fr;gap:.12rem;padding:.25rem 0}
+ .core-case.rv-taxi-layout .rv-money{border:0;background:transparent;overflow:visible}
+ .core-case.rv-taxi-layout .rv-money tbody td{font-size:15px;padding:9px;line-height:1.35}
+ .core-case.rv-taxi-layout .rv-money tbody td.rv-primary-amount{font-size:24px;padding:11px}
+ .core-case.rv-taxi-layout .rv-accessory-table th,.core-case.rv-taxi-layout .rv-accessory-table td{display:block;width:auto;padding:.45rem .6rem;font-size:14px}
+}
+@media print{.core-case.rv-taxi-layout > .rv-block{break-inside:avoid;box-shadow:none}.rv-case-hero{print-color-adjust:exact}}
+
+@media(max-width:600px){
+ .core-case.rv-taxi-layout .rv-money tbody td.rv-long-value{grid-column:1/-1;font-weight:500;line-height:1.45}
+}

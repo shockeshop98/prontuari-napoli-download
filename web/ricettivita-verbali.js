@@ -426,10 +426,13 @@
    }
    const anchor=core.querySelector('.rv-amounts')||core.querySelector('.pmr-panel')||core.querySelector('.case-law');
    anchor.after(edit.box);
-   const accessory=el(doc,'section','rv-extra');accessory.append(el(doc,'h3','','Sanzioni accessorie'));
+   const accessory=el(doc,'section','rv-extra rv-accessory');accessory.append(el(doc,'h3','','Sanzioni accessorie'));
    const measure=measures(id),rec=measure.find(x=>x[0].startsWith('Recidiva'));
-   if(rec){accessory.append(el(doc,'strong','',rec[0]),el(doc,'p','',rec[1]))}
-   else accessory.append(el(doc,'p','rv-hint','Nessuna sanzione accessoria specifica indicata per questa voce.'));
+   if(rec){
+    const table=el(doc,'table','rv-accessory-table'),body=el(doc,'tbody'),row=el(doc,'tr');
+    const label=el(doc,'th','',rec[0]);label.scope='row';row.append(label,el(doc,'td','',rec[1]));
+    body.append(row);table.append(body);accessory.append(table);
+   }else accessory.append(el(doc,'p','rv-hint','Nessuna sanzione accessoria specifica indicata per questa voce.'));
    core.append(accessory);
    const sector=measure.filter(x=>x!==rec);
    if(sector.length){const b=el(doc,'section','rv-extra');b.append(el(doc,'h3','','Misure di settore'));
@@ -445,8 +448,18 @@
    core.append(duties);
    // Stesso ordine di lettura del Taxi/NCC. Sposta solo i blocchi, senza riscrivere i dati.
    const norm=core.querySelector('.rv-normative'),amount=core.querySelector('.rv-amounts');
+   for(const cell of amount?.querySelectorAll('.rv-money td[data-label]:not(.rv-primary-amount)')||[]){
+    if(cell.textContent.trim().length>38)cell.classList.add('rv-long-value');
+   }
    const sectorBlocks=[...core.querySelectorAll(':scope > .rv-extra')].filter(n=>n!==accessory&&n!==duties);
    const other=[...core.children].filter(n=>![amount,accessory,norm,edit.box,duties,...sectorBlocks].includes(n));
+   // Il formato è comune al Taxi/NCC; contenuti, fonti e importi restano quelli della scheda.
+   core.classList.add('rv-taxi-layout');
+   const hero=core.parentElement?.querySelector(':scope > .case-hero');
+   hero?.classList.add('rv-case-hero');
+   for(const block of [norm,amount,accessory,edit.box,...sectorBlocks,duties,...other.filter(n=>n.classList.contains('field-check'))]){
+    block?.classList.add('rv-block');
+   }
    core.append(...[norm,amount,accessory,edit.box,...other,...sectorBlocks,duties].filter(Boolean));
   }
  }
